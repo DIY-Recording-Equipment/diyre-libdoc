@@ -43,13 +43,12 @@ Plain `.md` content edits and `_includes/*.liquid` template edits rebuild fine i
 
 ## Content structure
 
-- Guides live as `.md` files at repo root (`ctx.md`, `ssdiy.md`) — each is a full assembly manual, `layout: guide.liquid`.
+- Guides live as `.md` files at repo root (`ssdiy.md`, `15ips-mkiii.md`) — each is a full assembly manual, `layout: guide.liquid`. The file name is the URL (`15ips-mkiii.md` → `/15ips-mkiii/`), so a guide moved over from the old Pico site (`pico-manuals/content/`) must keep its Pico slug, or existing links from Shopify, packaging, QR codes and build maps break. Its images and sorting-sheet PDF go in `assets/<slug>/`: copy only Pico's full-size originals, not the `-600` thumbnails, because `eleventy-img` makes its own resized versions.
 - `docs/contact/index.md`, `docs/contact/troubleshooting.md`, `docs/contact/parts.md`, `docs/contact/thanks.md` — the contact/support pages (general contact form, troubleshooting-request form, missing/replacement-parts request, and the shared post-submit confirmation page). None of these are assembly guides, so none use `layout: guide.liquid` — see "Support / contact form" below.
 - `docs/troubleshooting/`, `docs/mods/`, `docs/shipping-and-returns/` — FAQ/reference articles migrated from the old HelpScout-based support.diy.re docs site (source export was dropped in a since-deleted `docs_articles/` staging folder). All use `layout: support.liquid` with a `date:` frontmatter key (**unquoted** `YYYY-MM-DD` — quoting it as a string triggers a `datePrefixText` filter quirk that double-prints "Last modified") set from the original article's `updated_at`, so the "Last modified" badge reflects real content history instead of the migration commit date. Where multiple old articles covered the same product's troubleshooting (e.g. EQP5 had separate "no signal" and "not unity gain" articles), they were combined into one `[Product] Troubleshooting` page with an `##` section per original topic — check for this pattern before adding a new per-symptom troubleshooting article for a product that already has one. `docs/troubleshooting/` is further split into `general/` and `product/` subfolders, each with its own `index.md` (`eleventyNavigation.parent: "Troubleshooting"`) — put a new article under whichever applies. Internal links between all these pages use root-relative `/docs/...` paths (e.g. `/docs/troubleshooting/general/slug/`); `docs/index.md`, `docs/troubleshooting/index.md`, `docs/mods/index.md`, and `docs/shipping-and-returns/index.md` are real listing/landing pages with their own `eleventyNavigation` entries, so each category is browsable, not just linkable.
-- `template.md` — starter template for new guides (copy, rename, fill in placeholders). Excluded from the build via `.eleventyignore` so it doesn't get its own page.
-- `old guides/` — legacy guides converted from the old Pico CMS format, currently **excluded from the build** via `.eleventyignore`. Revive by removing the ignore entry once ready.
-- `shortcodes-readme.md` / `STEPPARTS-README.md` — shortcode documentation (also build-excluded).
-- `.eleventyignore` currently excludes: `README.md`, `STEPPARTS-README.md`, `template.md`, `sandboxes/`, `assets/`, `old guides/`.
+- `readme/template.md` — starter template for new guides (copy to the repo root, rename to the product slug, fill in placeholders). `ssdiy.md` is the reference for how a finished guide looks; keep the template in step with it.
+- `readme/` also holds this file, `README.md`, `shortcodes-readme.md` / `STEPPARTS-README.md` (shortcode documentation) and the mail-config files. The whole folder is excluded from the build.
+- `.eleventyignore` currently excludes: `sandboxes/`, `assets/`, `readme/`.
 
 ### Guide frontmatter convention
 
@@ -75,21 +74,34 @@ schematic_url: https://...                    # optional
 ## Section Name (Bag 1) {.step}
 
 ---
-
-{% lightbox '/assets/slug/image.jpg', 'md' %}
-
+{% stepBlock '/assets/slug/first-step.jpg', 'md' %}
 ### Step Title {.step}
 
 Instructions as full sentences, imperative mood, terse. See `diyre-manual-tone` skill for voice.
+{% endstepBlock %}
+
+---
+{% stepBlock '/assets/slug/second-step.jpg', 'md' %}
+### Next Step Title {.step}
+
+More instructions.
+{% endstepBlock %}
 ```
+`{% stepBlock %}` wraps the photo with the heading and text that follow it, with the photo to the left of the text on wide screens. Put notes and warnings for a step inside its block as `{% alert %}`.
+
+Dividers: put a `---` line under every `##` section heading, between every step, before the final "Congratulations!" step and before "Help Us Improve". Don't put one directly before a section heading, since the heading has its own.
+
 `{.step}` on a heading makes it count toward step numbering/TOC (`h2Counter`/`h3Counter` CSS counters in `ds__defaults.css`). Both `h2.step` and `h3.step` are valid standalone — no forced nesting required.
+
+Guides moved over from Pico: write the text of each shared `@[/mods/*.html]` snippet straight into the step, adjusted to that kit, rather than through a shared shortcode. `@[/tools/*]` becomes `{% tool %}` and `@[/checks/*]` becomes `{% checks %}`. Notes Pico added after a snippet (part positions, colour markings) go into the step's own text. No `@[` should remain in a converted guide.
 
 ### Shortcodes (`_data/libdocFunctions.js`, registered in `.eleventy.js`)
 
 - `{% tool 'slug' %}` — tool card from `_data/tools.json`
+- `{% stepBlock 'img.jpg', 'sm'|'md'|'lg' %}…{% endstepBlock %}` — paired shortcode: the photo (GLightbox, same markup as `lightbox`) to the left of the step's heading and text on wide screens
 - `{% lightbox 'img1.jpg', ['img2.jpg', ...], 'sm'|'md'|'lg' %}` — GLightbox gallery; size classes defined in `ds__defaults.css` (`.lightbox-size-*`)
 - `{% resCalc %}` — inline resistor color-code calculator widget (reads `assets/includes/resCalc.html` + `assets/res-calc/resCalc10.js`)
-- `{% stepParts 'X.X' %}` / `{% stepResistors 'X.X' %}` — Airtable-backed parts-list rendering, keyed by page's `kit_sku` + step number. Data comes from `npm run fetch-parts` → `_data/partsCache.json`. **Not currently used by any live guide** (only documented/template examples) — don't assume `.part`/`.res-sort` CSS is dead just because it's unused in current output.
+- `{% stepParts 'X.X' %}` / `{% stepResistors 'X.X' %}` — Airtable-backed parts-list rendering, keyed by page's `kit_sku` + step number. Data comes from `_data/partsCache.json` plus images in `assets/parts/`, both committed. There's no fetch script: Claude refreshes the cache from the Airtable BOMs table through the Airtable connector. `readme/STEPPARTS-README.md` has the base, table and field IDs, the cache format and the steps. Used by `toneloc.md`; the Manual Step values in Airtable must match the guide's step numbers.
 - `{% checks 'capacitor', 'resistor', ... %}` — final-checks list from `_data/checks.json` (valid slugs: capacitor, diode, ic, resistor-array, resistor, solder, trim, transistor)
 - `{% feedbackForm %}`, `{% iconCard ... %}`, `{% alert '...', 'warning'|'success'|'info'|'danger', 'Title' %}`
 
@@ -121,11 +133,11 @@ There are multiple self-hosted contact/request forms, all sharing one PHP backen
 - Icomoon icon font replaced with a custom icon shortcode system
 - Floating TOC rewritten from `<details>/<summary>` to manual `div` + `style.display` toggle in `ui.js`
 - `_includes/libdoc_page.liquid` → replaced wholesale by `_includes/guide.liquid`
-- New: `tool`, `lightbox`, `feedbackForm`, `resCalc`, `stepParts`, `stepResistors`, `checks` shortcodes; Airtable parts integration (`scripts/fetch-parts.js`); `markdown-it-attrs`, `glightbox`, `airtable`, `dotenv` deps
+- New: `tool`, `lightbox`, `feedbackForm`, `resCalc`, `stepParts`, `stepResistors`, `checks` shortcodes; Airtable parts data in `_data/partsCache.json`, refreshed through the Airtable connector (the old `scripts/fetch-parts.js` and its `airtable`/`dotenv` deps were removed 2026-12-09); `markdown-it-attrs`, `glightbox` deps
 - Logo header + safety-precautions block added to `guide.liquid` (ported from the old Pico site's `_static` output), gated on `product` frontmatter being present
 
 ## Known open items / recent history
 
-- A "step image floats left, text sits right on wide screens" layout redesign was scoped but **not implemented**: would need a new paired shortcode (`stepBlock`) wrapping image + heading + text in a shared flex container (current `lightbox` output is a sibling to the following heading/text, not a parent — floats or a real wrapper are the two options; paired-shortcode wrapper was the direction being pursued last).
+- The Pico guides (`pico-manuals`, 24 guides) are being converted into this repo one at a time on the `pico-merge` branch, so `manuals.diy.re` becomes a single 11ty site ahead of the move from SiteGround to Cloudflare Pages. The plan and the list of guides still to convert are in `diyre-docs/Hosting/cloudflare-migration-plan.md`.
 - A live-site report ("lightbox and logo not loading on https://manuals.diy.re/ssdiy/") was raised but not yet diagnosed — the live site has bot-detection that blocks automated browser access, so this needs manual console/network inspection by a human, or a report of the actual browser console errors.
 - `assets/` contains ~150 files that were previously found deleted-but-uncommitted in git working tree at least once this project's history — if things look missing, check `git status` before assuming they were never added.

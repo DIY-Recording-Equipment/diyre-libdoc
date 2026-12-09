@@ -647,8 +647,8 @@ ${content}
                 const cachePath = path.join(process.cwd(), '_data/partsCache.json');
 
                 if (!fs.existsSync(cachePath)) {
-                    console.warn('stepParts shortcode: partsCache.json not found. Run "npm run fetch-parts" first.');
-                    return `<aside class="widget widget-alert"><div class="alert alert-warning">Parts data not available. Run <code>npm run fetch-parts</code> to fetch parts from Airtable.</div></aside>`;
+                    console.warn('stepParts shortcode: partsCache.json not found. Ask Claude to refresh it from Airtable (see readme/STEPPARTS-README.md).');
+                    return `<aside class="widget widget-alert"><div class="alert alert-warning">Parts data not available. Ask Claude to refresh <code>_data/partsCache.json</code> from Airtable (see <code>readme/STEPPARTS-README.md</code>).</div></aside>`;
                 }
 
                 const cacheContent = fs.readFileSync(cachePath, 'utf8');
@@ -726,8 +726,8 @@ ${content}
                 const cachePath = path.join(process.cwd(), '_data/partsCache.json');
 
                 if (!fs.existsSync(cachePath)) {
-                    console.warn('stepResistors shortcode: partsCache.json not found. Run "npm run fetch-parts" first.');
-                    return `<aside class="widget widget-alert"><div class="alert alert-warning">Parts data not available. Run <code>npm run fetch-parts</code> to fetch parts from Airtable.</div></aside>`;
+                    console.warn('stepResistors shortcode: partsCache.json not found. Ask Claude to refresh it from Airtable (see readme/STEPPARTS-README.md).');
+                    return `<aside class="widget widget-alert"><div class="alert alert-warning">Parts data not available. Ask Claude to refresh <code>_data/partsCache.json</code> from Airtable (see <code>readme/STEPPARTS-README.md</code>).</div></aside>`;
                 }
 
                 const cacheContent = fs.readFileSync(cachePath, 'utf8');

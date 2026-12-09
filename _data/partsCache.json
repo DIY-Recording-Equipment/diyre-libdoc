@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2025-10-23T21:21:03.522Z",
-  "recordCount": 34,
+  "lastUpdated": "2026-12-09T13:09:02.539124Z",
+  "recordCount": 45,
   "data": {
     "KIT-013.03": {
       "5.1": [
@@ -142,7 +142,7 @@
           "refdes": "C1",
           "itemName": ".1uF film",
           "qty": "1.00",
-          "markings": "",
+          "markings": "0,1/63-",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C005.png",
           "imageModified": "2025-10-23T21:21:02.979Z",
@@ -304,7 +304,7 @@
           "refdes": "C1, C3, C4",
           "itemName": ".1uF film",
           "qty": "3.00",
-          "markings": "",
+          "markings": "0,1/63-",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C005.png",
           "imageModified": "2025-10-23T21:21:02.411Z",
@@ -409,6 +409,135 @@
           "image": "/assets/parts/COM-T014.png",
           "imageModified": "2025-10-23T21:21:03.437Z",
           "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/LaOe41zX855dBqMTCLMjVw/JOUPptB87a-_CoS1tp1lh6MGNODtgZJvnfZO66XJdFtMPJMYf9048Ob7T29bRgAlAaRG4WyL9EaHSdjNA970lObHFEucsl-JXmYeHDBOaxbV8HMRD229ZHVSxLqtBIOeZyRqwBCZhwAgmZh5LkVIL-JbPiDEtUjziLlUJ6T615g/B9dMqmvNaMydKP77zqFbyEj8WOfN-tMOUJCgr5Rlw_s"
+        }
+      ]
+    },
+    "KIT-040.02": {
+      "2.1": [
+        {
+          "sku": "COM-T003",
+          "refdes": "Q1",
+          "itemName": "2N5458 JFET",
+          "qty": "1.00",
+          "markings": "CEN 2N5458",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T003.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T004",
+          "refdes": "Q2-Q5",
+          "itemName": "2N5088BU",
+          "qty": "4.00",
+          "markings": "CEN 2N5088",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T004.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T005",
+          "refdes": "Q6, Q7",
+          "itemName": "PN2907A-AP",
+          "qty": "2.00",
+          "markings": "JC2907A",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T005.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.1": [
+        {
+          "sku": "COM-C005",
+          "refdes": "C1",
+          "itemName": ".1uF film",
+          "qty": "1.00",
+          "markings": "0,1/63-",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C005.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C014",
+          "refdes": "C2",
+          "itemName": "10nF / 0.01uF film",
+          "qty": "1.00",
+          "markings": "10n 250V BC",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C014.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C025",
+          "refdes": "C5",
+          "itemName": "1nF / 1000pF film",
+          "qty": "1.00",
+          "markings": "1n",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C025.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.1": [
+        {
+          "sku": "COM-C093",
+          "refdes": "C3, C6, C10, C11, C12",
+          "itemName": "4.7uF 100v electrolytic polarized",
+          "qty": "5.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C093.png",
+          "imageModified": "2026-12-09T13:09:02.539124Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C001",
+          "refdes": "C4, C7, C22",
+          "itemName": "10uF Electrolytic NP",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C001.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C034",
+          "refdes": "C8, C14, C20",
+          "itemName": "47uF electrolytic NP",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C034.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C036",
+          "refdes": "C13",
+          "itemName": "2.2uF electrolytic NP",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C036.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C022",
+          "refdes": "C18, C19, C21",
+          "itemName": "100uF 25v electrolytic",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C022.png",
+          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
         }
       ]
     }

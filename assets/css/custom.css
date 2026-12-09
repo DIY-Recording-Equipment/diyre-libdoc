@@ -132,8 +132,16 @@ h2.step::before {
 h3.step {
     counter-reset: h4Counter;
     counter-increment: h3Counter;
-    font-weight:bold;  
-    font-size:1.2em;
+}
+/* Every h3 gets the step-heading look, numbered or not. The second selector
+   matches the specificity of the nested-heading rule in ds__defaults.css. */
+main h3,
+main > *:not(header) h3 {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+.step-block__content h3 {
+    display: block;
 }
 h3.step::before {
     content: counter(h2Counter) "." counter(h3Counter) " ";
