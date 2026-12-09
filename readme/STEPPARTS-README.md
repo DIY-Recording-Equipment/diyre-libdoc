@@ -2,7 +2,7 @@
 
 `{% stepParts %}` and `{% stepResistors %}` list the parts for one assembly step: positions (RefDes), part name, quantity, image and markings. They read from `_data/partsCache.json`, which is a snapshot of the BOMs in Airtable. Part images live in `assets/parts/`.
 
-The cache is refreshed by Claude through the **Airtable connector**, not by a script. There's no API key or `.env` to manage, and the build never contacts Airtable. Both the cache and the images are committed to git, so a deploy builds from exactly what's in the repo.
+The cache is refreshed by Claude through the **Airtable connector**: it fetches the BOM rows, then `readme/scripts/refresh_parts_cache.py` turns the saved result into the cache and downloads new images. There's no API key or `.env` to manage, and the build never contacts Airtable. Both the cache and the images are committed to git, so a deploy builds from exactly what's in the repo.
 
 ## Using the shortcodes in a guide
 

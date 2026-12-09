@@ -153,6 +153,17 @@ h4.step::before {
     content: counter(h2Counter) "." counter(h3Counter) "." counter(h4Counter) " ";
 }
 
+/* autoids (libdocFunctions.js) gives every h1/h2 pl-9="xs,sm", which upstream
+   used to make room for an anchor-link button. That button is removed here, so
+   below 960px the 56px padding only pushed headings right of the text. Match
+   the padding of the rest of main's children (main > * in ds__defaults.css). */
+@media (max-width: 959px) {
+    main > h1[pl-9],
+    main > h2[pl-9] {
+        padding-left: var(--ita-spacings-5);
+    }
+}
+
 /* Safety precautions block (header, above TOC on guide pages) */
 .safety-precautions {
     column-count: 2;
@@ -807,8 +818,10 @@ main .__search-occurrence {
 }
 
 /* Self-hosted video (raw <video> in guides, e.g. 73P2 calibration videos) */
-.widget-video video {
+.widget-video video,
+.widget-video iframe {
     display: block;
+    border: 0;
     width: 100%;
     aspect-ratio: 16 / 9;
     background-color: var(--ita-colors-neutral-900);

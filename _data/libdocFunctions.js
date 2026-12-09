@@ -703,7 +703,7 @@ ${content}
                     partsMarkup += `
                     <div class="part">
                         <p>${refdes}<br>${itemName}${qtyDisplay}</p>
-                        ${image ? `<img src="${image}" loading="lazy" decoding="async" alt="${itemName}">` : ''}
+                        ${image ? `<img src="${image}" loading="lazy" decoding="async" alt="${itemName.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">` : ''}
                         ${markings ? `<p>${markings}</p>` : ''}
                     </div>`;
                 });
