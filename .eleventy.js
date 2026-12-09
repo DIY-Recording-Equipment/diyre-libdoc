@@ -71,6 +71,8 @@ export default function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("core/assets");
     eleventyConfig.addPassthroughCopy("favicon.png");
     eleventyConfig.addPassthroughCopy(".htaccess");
+    // Cloudflare Pages redirects (the .htaccess rewrites, for Pages)
+    eleventyConfig.addPassthroughCopy("_redirects");
     // Support-form backend: plain PHP + vendored PHPMailer, copied through
     // untouched (no templating) so SiteGround's PHP layer can execute it.
     // mail-config.php (SMTP credentials) is deliberately NOT listed here —

@@ -1,0 +1,91 @@
+name: Build and deploy to Cloudflare Pages
+
+# Every branch deploys. `main` is the Pages production branch; any other branch
+# becomes a preview at https://<branch>.diyre-manuals.pages.dev (marked noindex).
+on:
+  push:
+    branches: ['**']
+  workflow_dispatch: {}
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PAGES_PROJECT: diyre-manuals
+
+jobs:
+  deploy:
+    # GitHub's own runner: unlike SiteGround, Cloudflare doesn't block it.
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Full history: the "Last modified" dates come from git.
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # eleventy-img skips any resized image that already exists in _site/img,
+      # so keeping that folder between runs turns an ~11-minute build into
+      # seconds. The run_id key saves a fresh cache every run; restore-keys
+      # loads the newest one. Bump "v1" to start over (that clears out images
+      # of photos that were removed or replaced). A branch can read its own
+      # caches and main's, so a new branch's first build reuses main's images.
+      - name: Restore resized images
+        uses: actions/cache@v4
+        with:
+          path: _site/img
+          key: eleventy-img-v1-${{ github.run_id }}
+          restore-keys: eleventy-img-v1-
+
+      # 11ty doesn't remove stale output, so clear everything except img.
+      - name: Build
+        run: |
+          mkdir -p _site
+          find _site -mindepth 1 -maxdepth 1 ! -name img -exec rm -rf {} +
+          npx @11ty/eleventy
+
+      # Catches dev-server image URLs leaking into the build (a past deploy
+      # broke this way when a stray `eleventy --serve` raced the build).
+      - name: Guard against dev-only image URLs
+        run: |
+          if grep -rl '\.11ty/image' _site; then
+            echo "::error::Build output references the Eleventy dev-server image endpoint instead of static /img/ files."
+            exit 1
+          fi
+
+      # SiteGround-only files. Pages can't run PHP and would serve these as
+      # plain downloads. Remove this step once the contact form is a Pages
+      # Function and the PHP files are gone from the repo.
+      - name: Remove SiteGround-only files
+        run: rm -rf _site/support-form-handler.php _site/phpmailer _site/.htaccess
+
+      - name: Create the Pages project if it doesn't exist
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create ${{ env.PAGES_PROJECT }} --production-branch=main
+        continue-on-error: true
+
+      # Run from the repo root, so a functions/ folder (the contact form, once
+      # it exists) is deployed with the site. Only changed files are uploaded.
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy _site --project-name=${{ env.PAGES_PROJECT }} --branch=${{ github.ref_name }}

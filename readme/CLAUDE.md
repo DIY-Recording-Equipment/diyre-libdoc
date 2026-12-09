@@ -13,9 +13,11 @@ Built on [Eleventy LibDoc](https://eleventy-libdoc.netlify.app/), forked from `i
 ```
 npm install
 npx @11ty/eleventy --serve --port=8081     # dev server (8080 is often already in use)
-rm -rf _site && npx @11ty/eleventy         # clean production build — always rm -rf first,
-                                            # 11ty does not clean stale output between builds
+find _site -mindepth 1 -maxdepth 1 ! -name img -exec rm -rf {} + ; npx @11ty/eleventy
+                                            # clean production build: clears everything except _site/img
 ```
+
+11ty does not remove stale output between builds, so clear `_site` before a production build, but keep `_site/img`. eleventy-img skips any resized image that already exists there (its file name includes a hash of the source photo and the settings, so a changed photo gets a new file). With `_site/img` kept, a build takes seconds. From an empty `_site` it takes about 11 minutes, almost all of it resizing 2,600+ images. Use `rm -rf _site` only to clear out images of photos that were removed or replaced, which are harmless but get deployed.
 
 Deploy = copy the entire contents of a freshly-built `_site/` to the server. `_site/assets/` is passthrough-copied originals; `_site/img/` is auto-generated resized/reformatted derivatives from the `eleventy-img` plugin — both are required, neither is optional.
 

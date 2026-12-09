@@ -1,0 +1,16 @@
+# Cloudflare Pages redirects (copied to _site by .eleventy.js).
+# The same rules as the mod_rewrite block in .htaccess, which SiteGround uses.
+
+# Root visits go to the store's manuals landing page; this site has no homepage.
+/                  https://www.diyrecordingequipment.com/pages/manuals  301
+/index.html        https://www.diyrecordingequipment.com/pages/manuals  301
+
+# /contact moved to the docs section.
+/contact           /docs/contact/  301
+/contact/          /docs/contact/  301
+
+# /contact/thanks/ and the old FormSubmit-style /contact-success moved with it.
+/contact/thanks    /docs/contact/thanks/  301
+/contact/thanks/   /docs/contact/thanks/  301
+/contact-success   /docs/contact/thanks/  301
+/contact-success/  /docs/contact/thanks/  301
