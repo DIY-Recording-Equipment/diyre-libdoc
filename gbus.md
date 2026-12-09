@@ -227,7 +227,6 @@ A small number on the plastic connector of the harness marks pin 1. Push the ter
 | 4 | C1 |
 | Jumper | NO2 to L(+) |
 
-{% alert 'In the first batches of kits, the wire colors are different from those in the photo. Follow the pin numbers, not the colors.', 'info', 'Note' %}
 {% endstepBlock %}
 
 ## Relays and Misc (Bag 4) {.step}
@@ -510,8 +509,6 @@ Use the parts from sub-bag 10.3. Populate the diodes, trimpot, resistors and cap
 The meter has two sets of pins: two big ones for the meter signal and two small ones for the LEDs. The body of the meter is marked with "+" and "-".
 
 As on the IN switch harness, pin 1 is marked on the plastic connector. Solder a jumper wire between the big + and little - pins. Then solder the pin 1 wire of the harness to little +.
-
-{% stepParts '10.4', kit_sku %}
 {% endstepBlock %}
 
 ---
@@ -552,8 +549,6 @@ After double checking the wiring, plug the harness into CON1.
 ### Trim and Tin Leads {.step}
 
 Trim the leads of the transformers to about 1.5" (38mm). Be generous: you can always cut them shorter, but you can't make them longer. Then strip about 1/8" (3mm) of insulation from each lead and tin it with a bit of solder.
-
-{% stepParts '11.1', kit_sku %}
 {% endstepBlock %}
 
 ---
@@ -630,8 +625,6 @@ Fasten the front panel to the case. Then put the meter and IN switch through the
 ### Install Knobs {.step}
 
 Press the knobs onto the pots and rotary switches.
-
-{% stepParts '12.7', kit_sku %}
 {% endstepBlock %}
 
 ## Final Checks
@@ -702,8 +695,6 @@ Finally, calibrate the meter so it is precise at 8dB of gain reduction. After ca
 ### Install Lid {.step}
 
 Place the lid on the case with the countersunk side facing up. Screw in the three screws that go into the U-bracket first, then the rest.
-
-{% stepParts '13.4', kit_sku %}
 {% endstepBlock %}
 
 ---

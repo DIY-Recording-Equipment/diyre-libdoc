@@ -2,7 +2,7 @@
 
 How to move an assembly guide from the old Pico site (`~/Sites/pico-manuals`) into this repo. It records the process and the decisions made while converting 73P 1.1 (`73p2.md`), which is the reference guide. Read `readme/CLAUDE.md` first for the repo layout, the step pattern and the shortcodes; this file only adds what the conversion work established.
 
-Converted so far: 73p2, 73p, gbus. Still to convert: **duo** (KIT-100.01).
+Converted: 73p2, 73p, gbus, duo. No Pico guides are left to convert.
 
 ## Ground rules
 
@@ -115,5 +115,18 @@ Decisions from the G Bus conversion that apply to later guides:
 - **Shared rows.** A BOM row whose parts are used across several steps (the G Bus lid screws also fasten the U-bracket) gets the step where it is first used, and the later step's text refers back to it.
 - **Duplicate rows.** Check for RefDes that appear in two BOM rows. G Bus had R27 in both its own row and the bag 7 10k row; the bag 7 row was corrected to "R28, R32, R33, R40".
 - **Calibration and lid.** When calibration needs the trimpots exposed, put Final Checks before a `## Calibration {.step}` section and make the lid its last step.
-- **Parts left out of the parts lists:** the G Bus wiring harnesses (H036, H037), ribbon cables (H031, H033, H035), switch caps (K013) and IN switch (E032) have no Manual Step. Parts that are listed without an image, by design: knobs (COM-K), chassis parts (HW-C), the meter (Z014) and the transformer (X012). Don't report these as missing images.
+- **Parts left out of the parts lists:** the G Bus wiring harnesses (H036, H037), ribbon cables (H031, H033, H035), switch caps (K013) and IN switch (E032) have no Manual Step. The knobs and knob inserts (K011, K012), chassis parts (HW-C051 to HW-C054), meter (Z014) and transformers (X012) were later taken out too, because they have no images. Steps 10.4, 11.1, 12.7 and 13.4 have no parts left, so they have no `stepParts`.
 - **Quotes in part names.** `stepParts` now escapes the alt text, so part names with `"` (`Quick-connect terminal 0.110"`) render correctly.
+
+## Colour Duo (converted)
+
+Decisions from the Duo conversion:
+
+- **Per-channel bags.** Sections 7-12 are built once per channel, and the BOM has one row per channel for each of those parts (from the L and R sub-kits). Only one row of each pair has a Manual Step, so the parts lists show the parts for one channel. The section 7 intro says so.
+- **Pico's H1 groups** (I/O Board, Drawer, Populating the Channels, Chassis) have no equivalent in the step numbering. Their text went into the intros of sections 1, 6 and 7.
+- **Two schematics and two build maps.** `schematic_url` is the I/O board and `drawer_schematic_url` the drawer, both linked in the `{% if schematic_url %}` block. `io_build_map_url` and `build_map_url` hold the two build maps, which share one `iconCard`.
+- **PCB revision note.** Step 6.6 differs between drawer PCB v1.1 and v1.2+. The top Version Check alert points to it, and the v1.1 instructions are a warning alert in the step.
+- **No full-size test image.** Pico only had `audio-tests-600.jpg`, so the optional audio test step uses the YouTube video embed instead of an image.
+- **Shared rows.** The 14 bracket screws (HW-S027) are listed in 13.4; 13.5 uses the remaining six and refers back.
+- **Left out of the parts lists:** the TRS nut and washer (COM-J011, COM-J012), the captive thumb screws (HW-S023), the SMD LED (COM-D018) and the hex key (HW-Y016). The Duo's chassis parts (HW-C037 to HW-C042: case, L-brackets, lid, rack ears, front panel) are also left out because they have no images.
+- **Parts without images:** in every guide, leave a non-resistor part out of the parts lists (no Manual Step) if it has no image in Airtable. Resistors are fine without one, since `stepResistors` shows color codes instead. If a step has no parts left, remove its `stepParts`.
