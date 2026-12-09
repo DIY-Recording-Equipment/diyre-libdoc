@@ -20,9 +20,9 @@ The cache is refreshed by Claude through the **Airtable connector**, not by a sc
    ```
 
    - `stepParts` shows every part for that step except resistors.
-   - `stepResistors` shows only resistors (Type contains "COM Resistor"), as a table with color codes.
+   - `stepResistors` shows only resistors (Type contains "COM Resistor"), as a table with color codes. Put it after `{% endstepBlock %}`, not inside the step block, so the table gets the full page width. Markings that aren't band colors (e.g. `12R 5% 1W`) show as plain text.
 
-3. The step number must match the **Manual Step** value on the kit's BOM rows in Airtable. It's the guide's own numbering: `2.1` is the first `{.step}` heading in section 2.
+3. The step number must match the **Manual Step** value on the kit's BOM rows in Airtable exactly. It's the guide's own numbering: `2.1` is the first `{.step}` heading in section 2, and `1.10` is the tenth heading in section 1 (it's a text field, so `1.10` and `1.1` are different steps).
 
 4. Ask Claude to refresh the parts cache for that kit (see below), then check the page.
 
@@ -45,7 +45,7 @@ Base **DIYRE Inventory** (`appli9y3ySiq4lzMt`), table **BOMs** (`tbln1MHGO2B9894
 | Cache key | BOMs field | Field ID | Notes |
 |---|---|---|---|
 | (kit key) | KIT | `fld0cC95TXqKnNr8N` | Linked record; its name is the kit SKU, e.g. `KIT-040.02` |
-| (step key) | Manual Step | `fldPsTsLrhlCaAkyb` | Number, e.g. `2.1`. Rows without one are skipped |
+| (step key) | Manual Step | `fldPsTsLrhlCaAkyb` | Single line text, e.g. `2.1` or `1.10`. Used as the step key exactly as typed, so write `1.1`, not `1.10`, for step 1.1. Rows without one are skipped |
 | `sku` | SKU | `fldyp0ln93dSSs2tE` | Linked part, e.g. `COM-C034`. Also the image file name |
 | `refdes` | RefDes | `fldQsbiNippmZuWUb` | e.g. `C8, C14, C20` |
 | `itemName` | Item Name | `fldJPTjZI97Eumnl6` | Lookup of the part's Name |

@@ -4,8 +4,6 @@ title: MB2 Assembly Guide
 product: MB2
 kit_sku: KIT-102.01
 version: "1.0"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/mb2
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
@@ -68,9 +66,9 @@ If this is your first time soldering, follow the 8-second soldering process belo
 ### Bend Resistors {.step}
 
 Bend the resistor leads 90 degrees at the body so they can be inserted into the PCB.
+{% endstepBlock %}
 
 {% stepResistors '1.1', kit_sku %}
-{% endstepBlock %}
 
 ---
 {% resCalc %}

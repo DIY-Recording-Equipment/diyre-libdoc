@@ -4,8 +4,6 @@ title: Colourupter Assembly Guide
 product: Colourupter
 kit_sku: KIT-019.03
 version: "2.5"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/colourupter
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

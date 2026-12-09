@@ -4,8 +4,6 @@ title: 15IPS mkIII Assembly Guide
 product: 15IPS Colour mkIII
 kit_sku: KIT-012.06
 version: "mkIII (2024)"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/15ips-tape-saturation-colour-mkii
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

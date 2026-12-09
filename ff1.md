@@ -4,8 +4,6 @@ title: FF1 Assembly Guide
 product: FF1 Fuzz Colour
 kit_sku: KIT-099.01
 version: false
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/ff1-fuzz-colour
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

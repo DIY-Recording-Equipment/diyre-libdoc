@@ -10,8 +10,6 @@ title: PRODUCT NAME Assembly Guide
 product: PRODUCT NAME
 kit_sku: KIT-XXX.XX
 version: "1.0"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/PRODUCT-SLUG
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

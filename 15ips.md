@@ -3,8 +3,6 @@ layout: guide.liquid
 title: 15IPS mkII Assembly Guide
 product: 15IPS Colour mkII
 version: "mkII"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/15ips-tape-saturation-colour-mkii
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

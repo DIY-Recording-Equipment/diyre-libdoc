@@ -4,8 +4,6 @@ title: JFT Mk II Assembly Guide
 product: JFT Colour mkII
 kit_sku: KIT-014.02
 version: "mkII"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/jft-class-a-transistor-colour-mkii
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

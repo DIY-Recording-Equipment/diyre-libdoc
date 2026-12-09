@@ -4,8 +4,6 @@ title: Toneloc Assembly Guide
 product: Toneloc
 kit_sku: KIT-040.02
 version: "2.0"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/toneloc-level-loc-compressor-colour
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

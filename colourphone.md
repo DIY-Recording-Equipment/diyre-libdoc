@@ -4,8 +4,6 @@ title: Colourphone Assembly Guide
 product: Colourphone
 kit_sku: KIT-034.02
 version: false
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/colourphone-telephone-distortion-colour
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

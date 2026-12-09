@@ -4,8 +4,6 @@ title: Distortastudio Assembly Guide
 product: Distortastudio
 kit_sku: KIT-039.02
 version: false
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/distortastudio-cassette-4-track-colour
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

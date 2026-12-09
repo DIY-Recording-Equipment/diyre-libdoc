@@ -1,45 +1,19 @@
 {
-  "lastUpdated": "2026-12-09T13:27:34.000Z",
-  "recordCount": 58,
+  "lastUpdated": "2026-12-09T15:18:11.000Z",
+  "recordCount": 203,
   "data": {
     "KIT-013.03": {
-      "5.1": [
-        {
-          "sku": "COM-C022",
-          "refdes": "C2, C3",
-          "itemName": "100uF 25v electrolytic",
-          "qty": "2.00",
-          "markings": "",
-          "type": "COM Capacitor",
-          "image": "/assets/parts/COM-C022.png",
-          "imageModified": "2025-10-23T21:21:01.843Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/_FtBcAKCcGGQNPzx30S0Sw/vHXd-y_tKgJivBfm5KBIg1iCL6_qbMEC0U6lmqwMxxI5UKzX1REOCcJKvnNLaFYikxDVjjnfe6AW0Gb1IiWfClzejU_3NJ6MpR9UwDZhAAyMnk-wO65_WUoLv2h-Ap-zfHVzSpgqBbyVpvlzdNnU32WMgboOzUN79bS1whPfS88/81iHcO8bXFcGwyIYkm7h0vxTC8q0xDvIJ7Zcm8w4RTo"
-        }
-      ],
-      "2.1": [
-        {
-          "sku": "COM-Z004",
-          "refdes": "DOA",
-          "itemName": "DOA Socket",
-          "qty": "7.00",
-          "markings": "",
-          "type": "COM Misc",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        }
-      ],
       "1.1": [
         {
           "sku": "HW-Y008",
           "refdes": "Standoff",
-          "itemName": "\"Standoff, nylon, locking, 1/4 inch\"",
+          "itemName": "Standoff, nylon, locking, 1/4 inch",
           "qty": "5.00",
           "markings": "",
           "type": "HW Misc",
           "image": "/assets/parts/HW-Y008.png",
-          "imageModified": "2025-10-23T21:21:02.084Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/jeXBQ1ykIQIVIwg_v9AlWg/FG0JqKZjh_NLI0GXYgl9BcIZ9AePrznAj7aSgOpQuJt_0ujrwCXmSt0t8ChFCn244nwEnP4oGCRzKnO1Tb3OVkyXh_huPg37qpgafk--jHGu6HcZWCViYHoLCwINH31FRMY4wZpBkXCALLxeBpNw5g/PcOXixll71wsjvRfrvpvbiFMxk47nPpyr0KeEppVq_c"
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
         }
       ],
       "1.2": [
@@ -51,8 +25,21 @@
           "markings": "",
           "type": "COM Header",
           "image": "/assets/parts/COM-H004.png",
-          "imageModified": "2025-10-23T21:21:02.191Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/Btuawx0eCUAbz9i8mkjKaQ/b7nEwb1rC_e6fezcnRqox6HRD0U6E1BWCfjCC0q3bWMr6CrPLayaK-Vcpq2yqrXPikhfGwtdOy4SsRxSrv7s8qt7x8cwMITE35FaN8A9pklhZw06-FVmbrIdJTIxpfh4PFbByEsn3kKwLiOMTswffQDAGPedKYxe3d6dhfIOnkM/AJgP0ipe-WnnjRStsiPcTPlVaP3zrgS19JF19L5_kF4"
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "2.1": [
+        {
+          "sku": "COM-Z004",
+          "refdes": "DOA",
+          "itemName": "DOA socket",
+          "qty": "7.00",
+          "markings": "",
+          "type": "COM Misc",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
         }
       ],
       "3.2": [
@@ -61,43 +48,10 @@
           "refdes": "R",
           "itemName": "47k",
           "qty": "1.00",
-          "markings": "\"yellow,violet,black,red,brown\"",
+          "markings": "yellow,violet,black,red,brown",
           "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-4.7k",
-          "refdes": "R6",
-          "itemName": "4.7k",
-          "qty": "1.00",
-          "markings": "\"yellow,violet,black,brown,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-10k",
-          "refdes": "R5",
-          "itemName": "10k",
-          "qty": "1.00",
-          "markings": "\"brown,black,black,red,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-100k",
-          "refdes": "R2",
-          "itemName": "100k",
-          "qty": "1.00",
-          "markings": "\"brown,black,black,orange,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
+          "image": "/assets/parts/COM-R-47k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -105,10 +59,21 @@
           "refdes": "R1, R4",
           "itemName": "249R",
           "qty": "2.00",
-          "markings": "\"red,yellow,white,black,brown\"",
+          "markings": "red,yellow,white,black,brown",
           "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
+          "image": "/assets/parts/COM-R-249R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-100k",
+          "refdes": "R2",
+          "itemName": "100k",
+          "qty": "1.00",
+          "markings": "brown,black,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-100k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -116,10 +81,58 @@
           "refdes": "R3",
           "itemName": "100R",
           "qty": "1.00",
-          "markings": "\"brown,black,black,black,brown\"",
+          "markings": "brown,black,black,black,brown",
           "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
+          "image": "/assets/parts/COM-R-100R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-10k",
+          "refdes": "R5",
+          "itemName": "10k",
+          "qty": "1.00",
+          "markings": "brown,black,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-10k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-4.7k",
+          "refdes": "R6",
+          "itemName": "4.7k",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-4.7k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.1": [
+        {
+          "sku": "COM-C005",
+          "refdes": "C1",
+          "itemName": ".1uF film",
+          "qty": "1.00",
+          "markings": "0,1/63-",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C005.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "5.1": [
+        {
+          "sku": "COM-C022",
+          "refdes": "C2, C3",
+          "itemName": "100uF 25v electrolytic",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C022.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
@@ -135,254 +148,20 @@
           "imageModified": "",
           "airtableUrl": ""
         }
-      ],
-      "4.1": [
-        {
-          "sku": "COM-C005",
-          "refdes": "C1",
-          "itemName": ".1uF film",
-          "qty": "1.00",
-          "markings": "0,1/63-",
-          "type": "COM Capacitor",
-          "image": "/assets/parts/COM-C005.png",
-          "imageModified": "2025-10-23T21:21:02.979Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/rX1zrfK6P4HVlnj27LNiKg/Btb9m06C0HVX4SO27Rnf06z5naoGliSLAUZ5SRyViLKixDmLi4SgJSBdiS01zbHZGvBfaFYjcBu7zkNIkclPLfEOKY0zltnBsTAqqBwluuXjhh4Vd2yWRfIYRvORkPCR6CM511pFAtgWD6hlW2DmDzdpRsJVk80CGKDZcVVUkLg/TpQLT9tmZDyPfiECVEz3zdaoi5v8k2Wt1iP2VrTDj1A"
-        }
       ]
     },
     "KIT-012.06": {
-      "2.2": [
-        {
-          "sku": "COM-R-22k",
-          "refdes": "R3, R11",
-          "itemName": "22k",
-          "qty": "2.00",
-          "markings": "\"red,red,black,red,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-470R",
-          "refdes": "R1, R6, R7",
-          "itemName": "470R",
-          "qty": "3.00",
-          "markings": "\"yellow,violet,black,black,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "LAB-020",
-          "refdes": "Label 2",
-          "itemName": "2 Sticker Big",
-          "qty": "1.00",
-          "markings": "",
-          "type": "Label, Uncountable",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-100k",
-          "refdes": "R10, R12",
-          "itemName": "100k",
-          "qty": "2.00",
-          "markings": "\"brown,black,black,orange,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-10k",
-          "refdes": "R5",
-          "itemName": "10k",
-          "qty": "1.00",
-          "markings": "\"brown,black,black,red,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-220k",
-          "refdes": "G",
-          "itemName": "220k",
-          "qty": "1.00",
-          "markings": "\"red,red,black,orange,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "BOX-017",
-          "refdes": "Bag 2",
-          "itemName": "2x3 Reseal Bag",
-          "qty": "1.00",
-          "markings": "",
-          "type": "Box, Uncountable",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-47k",
-          "refdes": "R",
-          "itemName": "47k",
-          "qty": "1.00",
-          "markings": "\"yellow,violet,black,red,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-2.7k",
-          "refdes": "R2",
-          "itemName": "2.7k",
-          "qty": "1.00",
-          "markings": "\"red,violet,black,brown,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-100R",
-          "refdes": "R9",
-          "itemName": "100R",
-          "qty": "1.00",
-          "markings": "\"brown,black,black,black,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-15k",
-          "refdes": "R8",
-          "itemName": "15k",
-          "qty": "1.00",
-          "markings": "\"brown,green,black,red,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        },
-        {
-          "sku": "COM-R-68R",
-          "refdes": "R4",
-          "itemName": "68R",
-          "qty": "1.00",
-          "markings": "\"blue,grey,black,gold,brown\"",
-          "type": "COM Resistor",
-          "image": "",
-          "imageModified": "",
-          "airtableUrl": ""
-        }
-      ],
       "1.1": [
         {
           "sku": "HW-Y008",
           "refdes": "Standoff",
-          "itemName": "\"Standoff, nylon, locking, 1/4 inch\"",
+          "itemName": "Standoff, nylon, locking, 1/4 inch",
           "qty": "5.00",
           "markings": "",
           "type": "HW Misc",
           "image": "/assets/parts/HW-Y008.png",
-          "imageModified": "2025-10-23T21:21:02.284Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/jeXBQ1ykIQIVIwg_v9AlWg/FG0JqKZjh_NLI0GXYgl9BcIZ9AePrznAj7aSgOpQuJt_0ujrwCXmSt0t8ChFCn244nwEnP4oGCRzKnO1Tb3OVkyXh_huPg37qpgafk--jHGu6HcZWCViYHoLCwINH31FRMY4wZpBkXCALLxeBpNw5g/PcOXixll71wsjvRfrvpvbiFMxk47nPpyr0KeEppVq_c"
-        }
-      ],
-      "4.3": [
-        {
-          "sku": "COM-C005",
-          "refdes": "C1, C3, C4",
-          "itemName": ".1uF film",
-          "qty": "3.00",
-          "markings": "0,1/63-",
-          "type": "COM Capacitor",
-          "image": "/assets/parts/COM-C005.png",
-          "imageModified": "2025-10-23T21:21:02.411Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/rX1zrfK6P4HVlnj27LNiKg/Btb9m06C0HVX4SO27Rnf06z5naoGliSLAUZ5SRyViLKixDmLi4SgJSBdiS01zbHZGvBfaFYjcBu7zkNIkclPLfEOKY0zltnBsTAqqBwluuXjhh4Vd2yWRfIYRvORkPCR6CM511pFAtgWD6hlW2DmDzdpRsJVk80CGKDZcVVUkLg/TpQLT9tmZDyPfiECVEz3zdaoi5v8k2Wt1iP2VrTDj1A"
-        },
-        {
-          "sku": "COM-C003",
-          "refdes": "C2",
-          "itemName": "22pF ceramic",
-          "qty": "1.00",
-          "markings": "",
-          "type": "COM Capacitor",
-          "image": "/assets/parts/COM-C003.png",
-          "imageModified": "2025-10-23T21:21:02.626Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/l_GgXDgbt_IoiuNZ3uh-wQ/YJyVRd9dVTcWj1CRYZ2iOAAS8-o6Ws_s6ojoZyW543mKOSuFT8ZvpnvFjpORV4D5TOe6TNEogEGmyi1ccwHssXu_a_CLqAypsejgEbwzZ7WovjG7eAwmdPHAFV4UfyduullY49gY-wSX6jH5nZy29N1pyKEixbpNNQAkjTxs-Ws/KoZNg4ZJk-OeS4hhGGwe5L8h6L2mBWekUmAncm9uoeg"
-        }
-      ],
-      "4.4": [
-        {
-          "sku": "COM-C022",
-          "refdes": "C5, C6, C7",
-          "itemName": "100uF 25v electrolytic",
-          "qty": "3.00",
-          "markings": "",
-          "type": "COM Capacitor",
-          "image": "/assets/parts/COM-C022.png",
-          "imageModified": "2025-10-23T21:21:02.518Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/_FtBcAKCcGGQNPzx30S0Sw/vHXd-y_tKgJivBfm5KBIg1iCL6_qbMEC0U6lmqwMxxI5UKzX1REOCcJKvnNLaFYikxDVjjnfe6AW0Gb1IiWfClzejU_3NJ6MpR9UwDZhAAyMnk-wO65_WUoLv2h-Ap-zfHVzSpgqBbyVpvlzdNnU32WMgboOzUN79bS1whPfS88/81iHcO8bXFcGwyIYkm7h0vxTC8q0xDvIJ7Zcm8w4RTo"
-        }
-      ],
-      "4.1": [
-        {
-          "sku": "COM-T013",
-          "refdes": "T1, T2, T5, T7",
-          "itemName": "BC327 PNP",
-          "qty": "4.00",
-          "markings": "",
-          "type": "COM Transistor",
-          "image": "/assets/parts/COM-T013.png",
-          "imageModified": "2025-10-23T21:21:02.737Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/HxKg7Euamy9ZbXEkpGxTkQ/mavV0ppgy94Yq-dannaE3yJM5tLhFacek_-0LI6WwYcfbZDrPMiMhCUP-JpN05lA1Eo941pQUgbGbi58ETo4TYR1E9yj_vjXpqBlL4MMoQ2IgVTsiTPSd6KPSGKHW7hGuc8jbHTw5hIv8Xs6H6cu1wqa7n4lfHNZx3vOfi0rzvg/iIgsV5tgQW5dawbridEyKBdUFyfixLb-pnbxza4ydB0"
-        }
-      ],
-      "3.1": [
-        {
-          "sku": "COM-D002",
-          "refdes": "D1-D4",
-          "itemName": "1N914",
-          "qty": "4.00",
-          "markings": "",
-          "type": "COM Diode",
-          "image": "/assets/parts/COM-D002.png",
-          "imageModified": "2025-10-23T21:21:02.856Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/Ld0jZhXRzrPL3fupO9nUGw/JKc_KnPJxvddaAy5GYJcDO-vuCcSkaY7-l5SnCEINCz9DaFEExiKd0_KUmwK7JCUqpHgUXDnL2I9SMxAnAFC8e2rFrYzdgE26ae1wqnTOMnaB_ATcNkOMMwCA-ADAwBCv7Ys6hA5YHPbXVG1D9d_AOMP9-c0XCQC5brjsD7GU4M/BPwTZMG2RGKmJplwXMMcMVx0Mc1opUwo3oYdQZHnfxg"
-        },
-        {
-          "sku": "COM-D019",
-          "refdes": "D5-D8",
-          "itemName": "BAT42 schottky",
-          "qty": "4.00",
-          "markings": "",
-          "type": "COM Diode",
-          "image": "/assets/parts/COM-D019.png",
-          "imageModified": "2025-10-23T21:21:03.117Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/xnpz-HIM0xOdBp2sTGCJyw/_nj4jWTE5YjHR074jj0bUwLkhuos38MQfpvvU6MpmMu3eexVzQGeffKLt_1nbbOAqaKqceOlQvP4973cCQ1TELnK8ngQz6NQwpzrtf-5PScGuUdZasTqJRFZ_c7IxvphhG_bKayTdZUCseCZasJBQg/6ZZHY98Re_eAif_4R-I-Csqc8oT9YrqH0rWlfhyiYB0"
-        }
-      ],
-      "3.2": [
-        {
-          "sku": "COM-D006",
-          "refdes": "LED1",
-          "itemName": "Red LED round 3mm",
-          "qty": "1.00",
-          "markings": "",
-          "type": "COM Diode",
-          "image": "/assets/parts/COM-D006.png",
-          "imageModified": "2025-10-23T21:21:03.231Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/IDWw7ULYwpSuO8iw47wBnA/KlB4E9zSuWXDAT3e6BuCQKhvZDQQk31u5ua3eLtnog67575HtZkub2rvwDWn4c3mqlbos4MCInPDV1DcPkaYrunps9YETCOi2yteN6yR7oz-iFdogmhM5TSrp00LWnqJEgWl-s9oc-z4w0WofZNHeQ/NMMaZb3ZKtBQy5Tmhft_WLhsDeMdN-kbDf4YKHU-mcY"
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
         }
       ],
       "1.2": [
@@ -394,21 +173,220 @@
           "markings": "",
           "type": "COM Header",
           "image": "/assets/parts/COM-H004.png",
-          "imageModified": "2025-10-23T21:21:03.338Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/Btuawx0eCUAbz9i8mkjKaQ/b7nEwb1rC_e6fezcnRqox6HRD0U6E1BWCfjCC0q3bWMr6CrPLayaK-Vcpq2yqrXPikhfGwtdOy4SsRxSrv7s8qt7x8cwMITE35FaN8A9pklhZw06-FVmbrIdJTIxpfh4PFbByEsn3kKwLiOMTswffQDAGPedKYxe3d6dhfIOnkM/AJgP0ipe-WnnjRStsiPcTPlVaP3zrgS19JF19L5_kF4"
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "2.2": [
+        {
+          "sku": "COM-R-220k",
+          "refdes": "G",
+          "itemName": "220k",
+          "qty": "1.00",
+          "markings": "red,red,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-220k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-47k",
+          "refdes": "R",
+          "itemName": "47k",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-47k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-470R",
+          "refdes": "R1, R6, R7",
+          "itemName": "470R",
+          "qty": "3.00",
+          "markings": "yellow,violet,black,black,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-470R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-2.7k",
+          "refdes": "R2",
+          "itemName": "2.7k",
+          "qty": "1.00",
+          "markings": "red,violet,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.7k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-22k",
+          "refdes": "R3, R11",
+          "itemName": "22k",
+          "qty": "2.00",
+          "markings": "red,red,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-22k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-68R",
+          "refdes": "R4",
+          "itemName": "68R",
+          "qty": "1.00",
+          "markings": "blue,gray,black,gold,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-68R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-10k",
+          "refdes": "R5",
+          "itemName": "10k",
+          "qty": "1.00",
+          "markings": "brown,black,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-10k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-15k",
+          "refdes": "R8",
+          "itemName": "15k",
+          "qty": "1.00",
+          "markings": "brown,green,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-15k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-100R",
+          "refdes": "R9",
+          "itemName": "100R",
+          "qty": "1.00",
+          "markings": "brown,black,black,black,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-100R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-100k",
+          "refdes": "R10, R12",
+          "itemName": "100k",
+          "qty": "2.00",
+          "markings": "brown,black,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-100k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.1": [
+        {
+          "sku": "COM-D002",
+          "refdes": "D1-D4",
+          "itemName": "1N914",
+          "qty": "4.00",
+          "markings": "",
+          "type": "COM Diode",
+          "image": "/assets/parts/COM-D002.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-D019",
+          "refdes": "D5-D8",
+          "itemName": "BAT42 schottky",
+          "qty": "4.00",
+          "markings": "",
+          "type": "COM Diode",
+          "image": "/assets/parts/COM-D019.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.2": [
+        {
+          "sku": "COM-D006",
+          "refdes": "LED1",
+          "itemName": "Red LED round 3mm",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Diode",
+          "image": "/assets/parts/COM-D006.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.1": [
+        {
+          "sku": "COM-T013",
+          "refdes": "T1, T2, T5, T7",
+          "itemName": "BC327 PNP",
+          "qty": "4.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T013.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
         }
       ],
       "4.2": [
         {
-          "sku": "COM-T014",
+          "sku": "COM-T028",
           "refdes": "T3, T4, T6",
           "itemName": "BC337 NPN",
           "qty": "3.00",
           "markings": "",
           "type": "COM Transistor",
-          "image": "/assets/parts/COM-T014.png",
-          "imageModified": "2025-10-23T21:21:03.437Z",
-          "airtableUrl": "https://v5.airtableusercontent.com/v3/u/46/46/1761264000000/LaOe41zX855dBqMTCLMjVw/JOUPptB87a-_CoS1tp1lh6MGNODtgZJvnfZO66XJdFtMPJMYf9048Ob7T29bRgAlAaRG4WyL9EaHSdjNA970lObHFEucsl-JXmYeHDBOaxbV8HMRD229ZHVSxLqtBIOeZyRqwBCZhwAgmZh5LkVIL-JbPiDEtUjziLlUJ6T615g/B9dMqmvNaMydKP77zqFbyEj8WOfN-tMOUJCgr5Rlw_s"
+          "image": "/assets/parts/COM-T028.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.3": [
+        {
+          "sku": "COM-C005",
+          "refdes": "C1, C3, C4",
+          "itemName": ".1uF film",
+          "qty": "3.00",
+          "markings": "0,1/63-",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C005.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C003",
+          "refdes": "C2",
+          "itemName": "22pF ceramic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C003.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.4": [
+        {
+          "sku": "COM-C022",
+          "refdes": "C5, C6, C7",
+          "itemName": "100uF 25v electrolytic",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C022.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
         }
       ]
     },
@@ -422,7 +400,7 @@
           "markings": "CEN 2N5458",
           "type": "COM Transistor",
           "image": "/assets/parts/COM-T003.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -433,7 +411,7 @@
           "markings": "CEN 2N5088",
           "type": "COM Transistor",
           "image": "/assets/parts/COM-T004.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -444,7 +422,7 @@
           "markings": "JC2907A",
           "type": "COM Transistor",
           "image": "/assets/parts/COM-T005.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
@@ -457,7 +435,7 @@
           "markings": "0,1/63-",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C005.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -468,7 +446,7 @@
           "markings": "10n 250V BC",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C014.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -479,7 +457,7 @@
           "markings": "1n",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C025.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
@@ -492,18 +470,18 @@
           "markings": "",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C093.png",
-          "imageModified": "2026-12-09T13:09:02.539124Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
           "sku": "COM-C001",
           "refdes": "C4, C7, C22",
-          "itemName": "10uF Electrolytic NP",
+          "itemName": "10uF electrolytic NP",
           "qty": "3.00",
           "markings": "",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C001.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -514,7 +492,7 @@
           "markings": "",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C034.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -525,7 +503,7 @@
           "markings": "",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C036.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -536,7 +514,7 @@
           "markings": "",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C022.png",
-          "imageModified": "2026-12-09T13:02:32.160225Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ]
@@ -551,7 +529,7 @@
           "markings": "brown,black,black,red,brown",
           "type": "COM Resistor",
           "image": "/assets/parts/COM-R-10k.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -559,10 +537,10 @@
           "refdes": "R3, R4",
           "itemName": "68R",
           "qty": "4.00",
-          "markings": "blue,grey,black,gold,brown",
+          "markings": "blue,gray,black,gold,brown",
           "type": "COM Resistor",
           "image": "/assets/parts/COM-R-68R.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -573,7 +551,7 @@
           "markings": "red,violet,black,brown,brown",
           "type": "COM Resistor",
           "image": "/assets/parts/COM-R-2.7k.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -584,7 +562,7 @@
           "markings": "yellow,violet,black,orange,brown",
           "type": "COM Resistor",
           "image": "/assets/parts/COM-R-470k.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
@@ -597,7 +575,7 @@
           "markings": "",
           "type": "COM Transistor",
           "image": "/assets/parts/COM-T013.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
@@ -610,7 +588,7 @@
           "markings": "",
           "type": "COM Transistor",
           "image": "/assets/parts/COM-T015.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
@@ -623,7 +601,7 @@
           "markings": "1n",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C025.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
@@ -634,7 +612,7 @@
           "markings": "",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C019.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
@@ -647,55 +625,1740 @@
           "markings": "",
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C022.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
       "4.1": [
         {
-          "sku": "COM-J007",
-          "refdes": "J2",
-          "itemName": "3-Pin XLR male",
-          "qty": "2.00",
-          "markings": "",
-          "type": "COM Jack",
-          "image": "/assets/parts/COM-J007.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
-          "airtableUrl": ""
-        },
-        {
           "sku": "COM-J008",
           "refdes": "J1",
-          "itemName": "3-Pin XLR female",
+          "itemName": "3-pin XLR female",
           "qty": "2.00",
           "markings": "",
           "type": "COM Jack",
           "image": "/assets/parts/COM-J008.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-J007",
+          "refdes": "J2",
+          "itemName": "3-pin XLR male",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Jack",
+          "image": "/assets/parts/COM-J007.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         },
         {
           "sku": "HW-S022",
-          "refdes": "XLR Screw",
+          "refdes": "XLR screw",
           "itemName": "4-38, black oxide, plastite, 3/8 inch",
           "qty": "8.00",
           "markings": "",
           "type": "HW Screw",
           "image": "/assets/parts/HW-S022.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ],
       "4.4": [
         {
           "sku": "HW-S027",
-          "refdes": "Case Screw",
+          "refdes": "Case screw",
           "itemName": "4-40, black oxide, pan, 1/4 inch",
           "qty": "9.00",
           "markings": "",
           "type": "HW Screw",
           "image": "/assets/parts/HW-S027.png",
-          "imageModified": "2026-12-09T13:27:34.000Z",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ]
+    },
+    "KIT-112.02": {
+      "1.2": [
+        {
+          "sku": "COM-R-4.7k",
+          "refdes": "R15, R16",
+          "itemName": "4.7k",
+          "qty": "2.00",
+          "markings": "yellow,violet,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-4.7k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1k",
+          "refdes": "R17",
+          "itemName": "1k",
+          "qty": "1.00",
+          "markings": "brown,black,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-1k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-6.8k",
+          "refdes": "R18, R21, R22",
+          "itemName": "6.8k",
+          "qty": "3.00",
+          "markings": "blue,gray,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-6.8k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-270R",
+          "refdes": "R19, R46",
+          "itemName": "270R",
+          "qty": "2.00",
+          "markings": "red,violet,black,black,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-100-1W",
+          "refdes": "R20",
+          "itemName": "100R 1W",
+          "qty": "1.00",
+          "markings": "brown,black,brown,gold",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-12-1W",
+          "refdes": "R42",
+          "itemName": "12R 1W",
+          "qty": "1.00",
+          "markings": "12R 5% 1W",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1M",
+          "refdes": "R43, R44",
+          "itemName": "1M",
+          "qty": "2.00",
+          "markings": "brown,black,black,yellow,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-470-1W",
+          "refdes": "R45",
+          "itemName": "470R 1W",
+          "qty": "1.00",
+          "markings": "yellow,violet,brown,gold",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.5k",
+          "refdes": "R47",
+          "itemName": "1.5k",
+          "qty": "1.00",
+          "markings": "brown,green,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        }
+      ],
+      "1.6": [
+        {
+          "sku": "COM-D005",
+          "refdes": "D2",
+          "itemName": "1N4004",
+          "qty": "1.00",
+          "markings": "1N4004",
+          "type": "COM Diode",
+          "image": "/assets/parts/COM-D005.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-D013",
+          "refdes": "D3",
+          "itemName": "9.1v zener",
+          "qty": "1.00",
+          "markings": "1N4 739 A",
+          "type": "COM Diode",
+          "image": "/assets/parts/COM-D013.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.7": [
+        {
+          "sku": "COM-C014",
+          "refdes": "C25",
+          "itemName": "10nF / 0.01uF film",
+          "qty": "1.00",
+          "markings": "10n 250V BC",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C014.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C004",
+          "refdes": "C28",
+          "itemName": ".1uF ceramic",
+          "qty": "1.00",
+          "markings": "BC104",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C004.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-Z001",
+          "refdes": "F1",
+          "itemName": "PPTC fuse",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Misc",
+          "image": "/assets/parts/COM-Z001.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T026",
+          "refdes": "T10",
+          "itemName": "ZVP2106A MOSFET",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T026.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.8": [
+        {
+          "sku": "COM-C066",
+          "refdes": "C11, C27",
+          "itemName": "470uF 25v electrolytic",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C066.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C028",
+          "refdes": "C12",
+          "itemName": "100uF 63v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C028.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C068",
+          "refdes": "C26",
+          "itemName": "1000uF 25v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C068.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C060",
+          "refdes": "C29",
+          "itemName": "22uF 25v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C060.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.9": [
+        {
+          "sku": "COM-J029",
+          "refdes": "J1",
+          "itemName": "TRS metal bushing",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Jack",
+          "image": "/assets/parts/COM-J029.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.10": [
+        {
+          "sku": "COM-D009",
+          "refdes": "LED1",
+          "itemName": "Red LED flat 3mm",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Diode",
+          "image": "/assets/parts/COM-D009.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.12": [
+        {
+          "sku": "COM-E006",
+          "refdes": "SW1-SW4",
+          "itemName": "DPDT pushbutton",
+          "qty": "4.00",
+          "markings": "",
+          "type": "COM Electro-mechanical",
+          "image": "/assets/parts/COM-E006.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.13": [
+        {
+          "sku": "COM-Z008",
+          "refdes": "U2",
+          "itemName": "24v DPDT signal relay",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Misc",
+          "image": "/assets/parts/COM-Z008.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.14": [
+        {
+          "sku": "COM-H041",
+          "refdes": "CON2A",
+          "itemName": "8-pin SIP socket",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Header",
+          "image": "/assets/parts/COM-H041.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-H039",
+          "refdes": "X2 header",
+          "itemName": "4-pin friction lock header",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Header",
+          "image": "/assets/parts/COM-H039.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "1.15": [
+        {
+          "sku": "HW-Y029",
+          "refdes": "H1",
+          "itemName": "TO-247 dual heatsink",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Misc",
+          "image": "/assets/parts/HW-Y029.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-N001",
+          "refdes": "H1 nut",
+          "itemName": "4-40, black oxide, hex",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Nut",
+          "image": "/assets/parts/HW-N001.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-Y027",
+          "refdes": "H1 pad",
+          "itemName": "TO-247 insulator pad",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Misc",
+          "image": "/assets/parts/HW-Y027.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-S005",
+          "refdes": "H1 screw",
+          "itemName": "4-40, black oxide, pan, 3/4 inch",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Screw",
+          "image": "/assets/parts/HW-S005.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-Y028",
+          "refdes": "H1 shoulder washer",
+          "itemName": "Transistor shoulder washer",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Misc",
+          "image": "/assets/parts/HW-Y028.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-W002",
+          "refdes": "H1 washer",
+          "itemName": "#4 nylon washer",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Washer",
+          "image": "/assets/parts/HW-W002.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T008",
+          "refdes": "T8, T9",
+          "itemName": "TIP3055 NPN power transistor",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T008.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "2.1": [
+        {
+          "sku": "COM-R-2.7k",
+          "refdes": "R23",
+          "itemName": "2.7k",
+          "qty": "1.00",
+          "markings": "red,violet,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.7k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-470k",
+          "refdes": "R24, R27",
+          "itemName": "470k",
+          "qty": "2.00",
+          "markings": "yellow,violet,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-470k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-4.7k",
+          "refdes": "R25",
+          "itemName": "4.7k",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-4.7k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-47k",
+          "refdes": "R26",
+          "itemName": "47k",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-47k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1M",
+          "refdes": "R28",
+          "itemName": "1M",
+          "qty": "1.00",
+          "markings": "brown,black,black,yellow,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-2.2M",
+          "refdes": "R29",
+          "itemName": "2.2M",
+          "qty": "1.00",
+          "markings": "red,red,black,yellow,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.2M.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-100k",
+          "refdes": "R30",
+          "itemName": "100k",
+          "qty": "1.00",
+          "markings": "brown,black,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-100k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-120k",
+          "refdes": "R31",
+          "itemName": "120k",
+          "qty": "1.00",
+          "markings": "brown,red,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-120k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "2.2": [
+        {
+          "sku": "COM-C047",
+          "refdes": "C13, C14",
+          "itemName": "22uF tantalum",
+          "qty": "2.00",
+          "markings": "226F",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C047.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C022",
+          "refdes": "C15",
+          "itemName": "100uF 25v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C022.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C004",
+          "refdes": "C16",
+          "itemName": ".1uF ceramic",
+          "qty": "1.00",
+          "markings": "BC104",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C004.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-D005",
+          "refdes": "D1",
+          "itemName": "1N4004",
+          "qty": "1.00",
+          "markings": "1N4004",
+          "type": "COM Diode",
+          "image": "/assets/parts/COM-D005.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T002",
+          "refdes": "T4",
+          "itemName": "2N7000 MOSFET",
+          "qty": "1.00",
+          "markings": "2N7000",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T002.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T027",
+          "refdes": "T5",
+          "itemName": "2SK170 JFET",
+          "qty": "1.00",
+          "markings": "LSK170",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T027.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-Z008",
+          "refdes": "U1",
+          "itemName": "24v DPDT signal relay",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Misc",
+          "image": "/assets/parts/COM-Z008.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.1": [
+        {
+          "sku": "COM-C087",
+          "refdes": "C40",
+          "itemName": "150pF film ",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C087.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.2": [
+        {
+          "sku": "COM-H044",
+          "refdes": "X1A, X1B",
+          "itemName": "8-pin header right angle",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Header",
+          "image": "/assets/parts/COM-H044.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.3": [
+        {
+          "sku": "COM-X015",
+          "refdes": "X1",
+          "itemName": "9045 mic input",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Transformer",
+          "image": "/assets/parts/COM-X015.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-S027",
+          "refdes": "X1 screw",
+          "itemName": "4-40, black oxide, pan, 1/4 inch",
+          "qty": "2.00",
+          "markings": "",
+          "type": "HW Screw",
+          "image": "/assets/parts/HW-S027.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.1": [
+        {
+          "sku": "COM-R-1k",
+          "refdes": "R48",
+          "itemName": "1k",
+          "qty": "1.00",
+          "markings": "brown,black,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-1k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.8k",
+          "refdes": "R49",
+          "itemName": "1.8k",
+          "qty": "1.00",
+          "markings": "brown,gray,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-1.8k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-3.9k",
+          "refdes": "R50, R53, R59",
+          "itemName": "3.9k",
+          "qty": "3.00",
+          "markings": "orange,white,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-3.3k",
+          "refdes": "R51, R58",
+          "itemName": "3.3k",
+          "qty": "2.00",
+          "markings": "orange,orange,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-3.3k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-2.2k",
+          "refdes": "R52",
+          "itemName": "2.2k",
+          "qty": "1.00",
+          "markings": "red,red,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.2k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-12k",
+          "refdes": "R54, R55",
+          "itemName": "12k",
+          "qty": "2.00",
+          "markings": "brown,red,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-2.7k",
+          "refdes": "R56, R57",
+          "itemName": "2.7k",
+          "qty": "2.00",
+          "markings": "red,violet,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.7k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-510R",
+          "refdes": "R60",
+          "itemName": "510R",
+          "qty": "1.00",
+          "markings": "green,brown,black,black,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-68R",
+          "refdes": "R61",
+          "itemName": "68R",
+          "qty": "1.00",
+          "markings": "blue,gray,black,gold,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-68R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-4.3k",
+          "refdes": "R62",
+          "itemName": "4.3k",
+          "qty": "1.00",
+          "markings": "yellow,orange,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-6.8k",
+          "refdes": "R63",
+          "itemName": "6.8k",
+          "qty": "1.00",
+          "markings": "blue,gray,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-6.8k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-330R",
+          "refdes": "R64",
+          "itemName": "330R",
+          "qty": "1.00",
+          "markings": "orange,orange,black,black,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-330R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-120R",
+          "refdes": "R65",
+          "itemName": "120R",
+          "qty": "1.00",
+          "markings": "brown,red,black,black,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        }
+      ],
+      "4.2": [
+        {
+          "sku": "COM-E044",
+          "refdes": "SW5",
+          "itemName": "Grayhill 12-pos rotary",
+          "qty": "1.00",
+          "markings": "",
+          "type": "",
+          "image": "/assets/parts/COM-E044.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.3": [
+        {
+          "sku": "COM-H042",
+          "refdes": "CON1B",
+          "itemName": "8-pin SIP header 20mm",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Header",
+          "image": "/assets/parts/COM-H042.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "5.1": [
+        {
+          "sku": "COM-R-15k",
+          "refdes": "R1",
+          "itemName": "15k",
+          "qty": "1.00",
+          "markings": "brown,green,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-15k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-120k",
+          "refdes": "R2",
+          "itemName": "120k",
+          "qty": "1.00",
+          "markings": "brown,red,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-120k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-51k",
+          "refdes": "R3",
+          "itemName": "51k",
+          "qty": "1.00",
+          "markings": "green,brown,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-91R",
+          "refdes": "R4",
+          "itemName": "91R",
+          "qty": "1.00",
+          "markings": "white,brown,black,gold,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.8k",
+          "refdes": "R5",
+          "itemName": "1.8k",
+          "qty": "1.00",
+          "markings": "brown,gray,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-1.8k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-470R",
+          "refdes": "R6",
+          "itemName": "470R",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,black,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-470R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.5k",
+          "refdes": "R7",
+          "itemName": "1.5k",
+          "qty": "1.00",
+          "markings": "brown,green,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-10k",
+          "refdes": "R8",
+          "itemName": "10k",
+          "qty": "1.00",
+          "markings": "brown,black,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-10k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-5.1k",
+          "refdes": "R9",
+          "itemName": "5.1k",
+          "qty": "1.00",
+          "markings": "green,brown,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-5.1k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-68k",
+          "refdes": "R10",
+          "itemName": "68k",
+          "qty": "1.00",
+          "markings": "blue,gray,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-47k",
+          "refdes": "R11",
+          "itemName": "47k",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-47k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-2.2k",
+          "refdes": "R12",
+          "itemName": "2.2k",
+          "qty": "1.00",
+          "markings": "red,red,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.2k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-390R",
+          "refdes": "R13",
+          "itemName": "390R",
+          "qty": "1.00",
+          "markings": "orange,white,black,black,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-390R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-33k",
+          "refdes": "R14",
+          "itemName": "33K",
+          "qty": "1.00",
+          "markings": "orange,orange,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-33k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "5.2": [
+        {
+          "sku": "COM-T020",
+          "refdes": "T1, T2, T3",
+          "itemName": "BC109C NPN",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T020.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-Z015",
+          "refdes": "T1, T2, T3 spacer",
+          "itemName": "TO-18 transistor spacer",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Misc",
+          "image": "/assets/parts/COM-Z015.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "5.3": [
+        {
+          "sku": "COM-C065",
+          "refdes": "C1",
+          "itemName": "150uF 6.3v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C065.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C060",
+          "refdes": "C2",
+          "itemName": "22uF 25v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C060.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C069",
+          "refdes": "C3",
+          "itemName": "470uF 6.3v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C069.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C090",
+          "refdes": "C4",
+          "itemName": "1.5nF / 1500pF film",
+          "qty": "1.00",
+          "markings": "WIMA 1500",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C090.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C074",
+          "refdes": "C5",
+          "itemName": "100pF film",
+          "qty": "1.00",
+          "markings": "WIMA 100/100-",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C074.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C047",
+          "refdes": "C6, C9, C10",
+          "itemName": "22uF tantalum",
+          "qty": "3.00",
+          "markings": "226F",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C047.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C088",
+          "refdes": "C7",
+          "itemName": "680pF film",
+          "qty": "1.00",
+          "markings": "WIMA 680/63",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C088.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C025",
+          "refdes": "C8",
+          "itemName": "1nF / 1000pF film",
+          "qty": "1.00",
+          "markings": "1n",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C025.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "5.4": [
+        {
+          "sku": "COM-H041",
+          "refdes": "CON1A",
+          "itemName": "8-pin SIP socket",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Header",
+          "image": "/assets/parts/COM-H041.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "6.1": [
+        {
+          "sku": "COM-R-18k",
+          "refdes": "R66",
+          "itemName": "18k",
+          "qty": "1.00",
+          "markings": "brown,gray,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-120k",
+          "refdes": "R67",
+          "itemName": "120k",
+          "qty": "1.00",
+          "markings": "brown,red,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-120k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-68k",
+          "refdes": "R68",
+          "itemName": "68k",
+          "qty": "1.00",
+          "markings": "blue,gray,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-470R",
+          "refdes": "R69",
+          "itemName": "470R",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,black,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-470R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-51k",
+          "refdes": "R70",
+          "itemName": "51k",
+          "qty": "1.00",
+          "markings": "green,brown,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-47k",
+          "refdes": "R71",
+          "itemName": "47k",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-47k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.5k",
+          "refdes": "R72",
+          "itemName": "1.5k",
+          "qty": "1.00",
+          "markings": "brown,green,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-10k",
+          "refdes": "R73",
+          "itemName": "10k",
+          "qty": "1.00",
+          "markings": "brown,black,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-10k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.8k",
+          "refdes": "R74",
+          "itemName": "1.8k",
+          "qty": "1.00",
+          "markings": "brown,gray,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-1.8k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-5.1k",
+          "refdes": "R75",
+          "itemName": "5.1k",
+          "qty": "1.00",
+          "markings": "green,brown,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-5.1k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-390R",
+          "refdes": "R76",
+          "itemName": "390R",
+          "qty": "1.00",
+          "markings": "orange,white,black,black,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-390R.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-2.2k",
+          "refdes": "R77",
+          "itemName": "2.2k",
+          "qty": "1.00",
+          "markings": "red,red,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.2k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-33k",
+          "refdes": "R78",
+          "itemName": "33K",
+          "qty": "1.00",
+          "markings": "orange,orange,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-33k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "6.2": [
+        {
+          "sku": "COM-C088",
+          "refdes": "C30",
+          "itemName": "680pF film",
+          "qty": "1.00",
+          "markings": "WIMA 680/63",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C088.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C074",
+          "refdes": "C31",
+          "itemName": "100pF film",
+          "qty": "1.00",
+          "markings": "WIMA 100/100-",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C074.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C065",
+          "refdes": "C32",
+          "itemName": "150uF 6.3v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C065.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C047",
+          "refdes": "C33, C35, C37",
+          "itemName": "22uF tantalum",
+          "qty": "3.00",
+          "markings": "226F",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C047.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C060",
+          "refdes": "C34",
+          "itemName": "22uF 25v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C060.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C090",
+          "refdes": "C36",
+          "itemName": "1.5nF / 1500pF film",
+          "qty": "1.00",
+          "markings": "WIMA 1500",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C090.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C025",
+          "refdes": "C38",
+          "itemName": "1nF / 1000pF film",
+          "qty": "1.00",
+          "markings": "1n",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C025.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C069",
+          "refdes": "C39",
+          "itemName": "470uF 6.3v electrolytic",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C069.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T020",
+          "refdes": "T11, T12, T13",
+          "itemName": "BC109C NPN",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T020.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-Z015",
+          "refdes": "T11, T12, T13 spacer",
+          "itemName": "TO-18 transistor spacer",
+          "qty": "3.00",
+          "markings": "",
+          "type": "COM Misc",
+          "image": "/assets/parts/COM-Z015.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-E036",
+          "refdes": "VR2",
+          "itemName": "5k trim top adjust",
+          "qty": "1.00",
+          "markings": "W502",
+          "type": "COM Electro-mechanical",
+          "image": "/assets/parts/COM-E036.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "6.3": [
+        {
+          "sku": "COM-E040",
+          "refdes": "VR3",
+          "itemName": "10kA no detent 9mm",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Electro-mechanical",
+          "image": "/assets/parts/COM-E040.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "6.4": [
+        {
+          "sku": "COM-H043",
+          "refdes": "CON2B",
+          "itemName": "8-pin SIP header 12mm",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Header",
+          "image": "/assets/parts/COM-H043.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "7.1": [
+        {
+          "sku": "COM-R-2.2k",
+          "refdes": "R32",
+          "itemName": "2.2k",
+          "qty": "1.00",
+          "markings": "red,red,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.2k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-3.3k",
+          "refdes": "R33",
+          "itemName": "3.3k",
+          "qty": "1.00",
+          "markings": "orange,orange,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-3.3k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-56k",
+          "refdes": "R34",
+          "itemName": "56k",
+          "qty": "1.00",
+          "markings": "green,blue,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-47-1W",
+          "refdes": "R35",
+          "itemName": "47R 1W",
+          "qty": "1.00",
+          "markings": "yellow,violet,black,gold",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.2k",
+          "refdes": "R36, R39",
+          "itemName": "1.2k",
+          "qty": "2.00",
+          "markings": "brown,red,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-1.2k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-18k",
+          "refdes": "R37",
+          "itemName": "18k",
+          "qty": "1.00",
+          "markings": "brown,gray,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-33k",
+          "refdes": "R38",
+          "itemName": "33K",
+          "qty": "1.00",
+          "markings": "orange,orange,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-33k.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-1.5k",
+          "refdes": "R40",
+          "itemName": "1.5k",
+          "qty": "1.00",
+          "markings": "brown,green,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-68k",
+          "refdes": "R41",
+          "itemName": "68k",
+          "qty": "1.00",
+          "markings": "blue,gray,black,red,brown",
+          "type": "COM Resistor",
+          "image": "",
+          "imageModified": "",
+          "airtableUrl": ""
+        }
+      ],
+      "7.2": [
+        {
+          "sku": "COM-C047",
+          "refdes": "C17",
+          "itemName": "22uF tantalum",
+          "qty": "1.00",
+          "markings": "226F",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C047.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C022",
+          "refdes": "C18, C20, C23, C24",
+          "itemName": "100uF 25v electrolytic",
+          "qty": "4.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C022.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C089",
+          "refdes": "C19",
+          "itemName": "330pF film",
+          "qty": "1.00",
+          "markings": "WIMA 330/63",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C089.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C062",
+          "refdes": "C21",
+          "itemName": "4.7nF / 4700pF / .0047uF film",
+          "qty": "1.00",
+          "markings": "WIMA 4700 100",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C062.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C063",
+          "refdes": "C22",
+          "itemName": "220pF film",
+          "qty": "1.00",
+          "markings": "WIMA 220 100",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C063.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-T020",
+          "refdes": "T6, T7",
+          "itemName": "BC109C NPN",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T020.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-Z015",
+          "refdes": "T6, T7 spacer",
+          "itemName": "TO-18 transistor spacer",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Misc",
+          "image": "/assets/parts/COM-Z015.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-E036",
+          "refdes": "VR1",
+          "itemName": "5k trim top adjust",
+          "qty": "1.00",
+          "markings": "W502",
+          "type": "COM Electro-mechanical",
+          "image": "/assets/parts/COM-E036.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "8.1": [
+        {
+          "sku": "HW-S027",
+          "refdes": "Standoff screw",
+          "itemName": "4-40, black oxide, pan, 1/4 inch",
+          "qty": "6.00",
+          "markings": "",
+          "type": "HW Screw",
+          "image": "/assets/parts/HW-S027.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-S026",
+          "refdes": "X1 screw",
+          "itemName": "4-40, black oxide, flat undercut, 3/16 inch",
+          "qty": "2.00",
+          "markings": "",
+          "type": "HW Screw",
+          "image": "/assets/parts/HW-S026.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "8.2": [
+        {
+          "sku": "HW-N007",
+          "refdes": "X2 nut",
+          "itemName": "6-32, steel, lock washer, hex",
+          "qty": "2.00",
+          "markings": "",
+          "type": "HW Nut",
+          "image": "/assets/parts/HW-N007.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-S028",
+          "refdes": "X2 screw",
+          "itemName": "6-32, stainless, flat undercut, 1/4 inch",
+          "qty": "2.00",
+          "markings": "",
+          "type": "HW Screw",
+          "image": "/assets/parts/HW-S028.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "8.3": [
+        {
+          "sku": "COM-K016",
+          "refdes": "Cap 48",
+          "itemName": "48",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Knob",
+          "image": "/assets/parts/COM-K016.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-K017",
+          "refdes": "Cap LN",
+          "itemName": "LN",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Knob",
+          "image": "/assets/parts/COM-K017.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-K015",
+          "refdes": "Cap Lo Z",
+          "itemName": "Low Z",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Knob",
+          "image": "/assets/parts/COM-K015.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-K014",
+          "refdes": "Cap polarity",
+          "itemName": "Polarity",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Knob",
+          "image": "/assets/parts/COM-K014.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "8.4": [
+        {
+          "sku": "HW-Y026",
+          "refdes": "GAIN standoff",
+          "itemName": "Standoff, 4-40, aluminum, hex, m-f, 3/4 inch",
+          "qty": "2.00",
+          "markings": "",
+          "type": "HW Misc",
+          "image": "/assets/parts/HW-Y026.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-Y025",
+          "refdes": "PRE 2 standoff",
+          "itemName": "Standoff, 4-40, aluminum, hex, m-f, 7/16 inch",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Misc",
+          "image": "/assets/parts/HW-Y025.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "8.5": [
+        {
+          "sku": "HW-N004",
+          "refdes": "Pot nut",
+          "itemName": "Hex pot nut",
+          "qty": "1.00",
+          "markings": "",
+          "type": "HW Nut",
+          "image": "/assets/parts/HW-N004.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-K018",
+          "refdes": "SW5 knob",
+          "itemName": "Marconi red gain",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Knob",
+          "image": "/assets/parts/COM-K018.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-K019",
+          "refdes": "VR3 knob",
+          "itemName": "Marconi gray trim",
+          "qty": "1.00",
+          "markings": "",
+          "type": "COM Knob",
+          "image": "/assets/parts/COM-K019.png",
+          "imageModified": "2026-12-09T15:18:11.000Z",
           "airtableUrl": ""
         }
       ]

@@ -4,8 +4,6 @@ title: L2A Assembly Guide
 product: L2A
 kit_sku: KIT-001.06
 version: "Rev E"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/l2a
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

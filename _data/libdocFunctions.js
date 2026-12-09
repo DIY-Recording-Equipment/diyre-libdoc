@@ -772,27 +772,24 @@ ${content}
                     return refA.localeCompare(refB, undefined, { numeric: true, sensitivity: 'base' });
                 });
 
-                // Helper function to parse color bands from markings for markdown
+                // Turn markings into color-band spans. Markings that aren't a
+                // comma-separated list of band colors (e.g. "12R 5% 1W", printed
+                // on some power resistors) are shown as plain text instead.
+                const bandColors = ['black', 'brown', 'red', 'orange', 'yellow', 'green', 'blue', 'violet', 'purple', 'gray', 'white', 'gold', 'silver'];
+                const escapeHtml = (str) => str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
                 const parseColorBands = (markings) => {
                     if (!markings) return '';
 
-                    // Remove quotes and extra whitespace
                     const cleaned = markings.replace(/["']/g, '').trim();
-
-                    // Check if this is a text marking (not color bands)
-                    if (cleaned.toLowerCase().startsWith('marking')) {
-                        return cleaned;
-                    }
-
-                    // Split by comma to get individual colors
                     const colors = cleaned.split(',').map(c => c.trim().toLowerCase());
 
-                    // Generate spans for each color (HTML in markdown)
-                    const spans = colors.map(color =>
+                    if (!colors.every(color => bandColors.includes(color))) {
+                        return `<span class="res-text">${escapeHtml(cleaned)}</span>`;
+                    }
+
+                    return colors.map(color =>
                         `<span class="${color}">${color}</span>`
                     ).join('');
-
-                    return spans;
                 };
 
                 // Generate HTML table rows directly
@@ -803,7 +800,7 @@ ${content}
                     const markings = resistor.markings || '';
                     const colorBands = parseColorBands(markings);
 
-                    tableRows += `<tr><td>${refdes}</td><td>${itemName}</td><td class="res-sort">${colorBands}</td></tr>`;
+                    tableRows += `<tr><td>${refdes}</td><td>${itemName}</td><td><div class="res-sort">${colorBands}</div></td></tr>`;
                 });
 
                 // Generate HTML table

@@ -4,8 +4,6 @@ title: TSX Assembly Guide
 product: TSX Colour
 kit_sku: KIT-078.02
 version: false
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/tsx-guitar-overdrive-colour
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

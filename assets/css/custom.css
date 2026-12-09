@@ -387,6 +387,11 @@ h4.step::before {
     text-align: center;
     flex-shrink: 0;
 }
+.res-sort span.res-text {
+    min-width: 0;
+    padding-left: 0;
+    text-transform: none;
+}
 .brown {
     background-color: #664838;
     color: #fff;
@@ -705,6 +710,12 @@ main .alert[data-title]::before {
     border:none;
     margin-bottom:0;
 }
+/* The theme's info alert is white on a near-white page, so it read as loose
+   text. Give it a light blue panel like the other alert types. */
+main .alert.alert-info {
+    background-color: var(--ita-colors-primary-200);
+    color: var(--ita-colors-primary-900);
+}
 
 /* ROUNDED CORNERS REMOVAL
  * The base theme (core/assets/css/ds.css, ds__defaults.css,
@@ -793,4 +804,12 @@ main .__search-occurrence {
 }
 #nav_primary li.nav_primary__parent.nav_primary__collapsed > ol {
     display: none;
+}
+
+/* Self-hosted video (raw <video> in guides, e.g. 73P2 calibration videos) */
+.widget-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: var(--ita-colors-neutral-900);
 }

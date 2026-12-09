@@ -4,8 +4,6 @@ title: CTX mkII Assembly Guide
 product: CTX Colour mkII
 kit_sku: KIT-013.03
 version: "mkII"
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/ctx-cinemag-transformer-colour-mkii
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started

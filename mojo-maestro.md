@@ -4,8 +4,6 @@ title: Mojo Maestro Assembly Guide
 product: Mojo Maestro
 kit_sku: KIT-092.04
 version: false
-complexity: Beginner
-estimated_time: 1 hour
 product_url: https://www.diyrecordingequipment.com/products/mojo-maestro-passive-clipping-colour
 support_url: https://support.diy.re/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
