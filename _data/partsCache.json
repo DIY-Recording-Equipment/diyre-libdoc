@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T13:09:02.539124Z",
-  "recordCount": 45,
+  "lastUpdated": "2026-12-09T13:27:34.000Z",
+  "recordCount": 58,
   "data": {
     "KIT-013.03": {
       "5.1": [
@@ -537,6 +537,165 @@
           "type": "COM Capacitor",
           "image": "/assets/parts/COM-C022.png",
           "imageModified": "2026-12-09T13:02:32.160225Z",
+          "airtableUrl": ""
+        }
+      ]
+    },
+    "KIT-102.01": {
+      "1.1": [
+        {
+          "sku": "COM-R-10k",
+          "refdes": "R1, R2",
+          "itemName": "10k",
+          "qty": "4.00",
+          "markings": "brown,black,black,red,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-10k.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-68R",
+          "refdes": "R3, R4",
+          "itemName": "68R",
+          "qty": "4.00",
+          "markings": "blue,grey,black,gold,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-68R.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-2.7k",
+          "refdes": "R5, R6",
+          "itemName": "2.7k",
+          "qty": "4.00",
+          "markings": "red,violet,black,brown,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-2.7k.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-R-470k",
+          "refdes": "R7, R8",
+          "itemName": "470k",
+          "qty": "4.00",
+          "markings": "yellow,violet,black,orange,brown",
+          "type": "COM Resistor",
+          "image": "/assets/parts/COM-R-470k.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "2.1": [
+        {
+          "sku": "COM-T013",
+          "refdes": "T1, T2",
+          "itemName": "BC327 PNP",
+          "qty": "4.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T013.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "2.2": [
+        {
+          "sku": "COM-T015",
+          "refdes": "T3",
+          "itemName": "LSK389",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Transistor",
+          "image": "/assets/parts/COM-T015.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.1": [
+        {
+          "sku": "COM-C025",
+          "refdes": "C1, C2",
+          "itemName": "1nF / 1000pF film",
+          "qty": "4.00",
+          "markings": "1n",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C025.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-C019",
+          "refdes": "C3, C4",
+          "itemName": "220nF / .22uF film",
+          "qty": "4.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C019.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "3.2": [
+        {
+          "sku": "COM-C022",
+          "refdes": "C5",
+          "itemName": "100uF 25v electrolytic",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Capacitor",
+          "image": "/assets/parts/COM-C022.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.1": [
+        {
+          "sku": "COM-J007",
+          "refdes": "J2",
+          "itemName": "3-Pin XLR male",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Jack",
+          "image": "/assets/parts/COM-J007.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "COM-J008",
+          "refdes": "J1",
+          "itemName": "3-Pin XLR female",
+          "qty": "2.00",
+          "markings": "",
+          "type": "COM Jack",
+          "image": "/assets/parts/COM-J008.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        },
+        {
+          "sku": "HW-S022",
+          "refdes": "XLR Screw",
+          "itemName": "4-38, black oxide, plastite, 3/8 inch",
+          "qty": "8.00",
+          "markings": "",
+          "type": "HW Screw",
+          "image": "/assets/parts/HW-S022.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
+          "airtableUrl": ""
+        }
+      ],
+      "4.4": [
+        {
+          "sku": "HW-S027",
+          "refdes": "Case Screw",
+          "itemName": "4-40, black oxide, pan, 1/4 inch",
+          "qty": "9.00",
+          "markings": "",
+          "type": "HW Screw",
+          "image": "/assets/parts/HW-S027.png",
+          "imageModified": "2026-12-09T13:27:34.000Z",
           "airtableUrl": ""
         }
       ]

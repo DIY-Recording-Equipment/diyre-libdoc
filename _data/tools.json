@@ -18,6 +18,12 @@
     "img_src": "/assets/tools/flathead.jpg"
   },
   {
+    "slug": "hobby-knife",
+    "name": "Hobby Knife",
+    "description": "A hobby or \"X-acto\" knife with a sharp tip for cutting copper traces.",
+    "img_src": "/assets/tools/hobby-knife.jpg"
+  },
+  {
     "slug": "multi-meter",
     "name": "Multi-meter",
     "description": "If you run into problems, a multimeter can come in handy. You can also use it to sort resistors.",
@@ -70,5 +76,11 @@
     "name": "Wire Cutters",
     "description": "A good pair will be sharp and have a fine point for cutting leads down right at the solder joint. Don't use a set of large cutters meant for household wiring.",
     "img_src": "/assets/tools/wire-cutters.jpg"
+  },
+  {
+    "slug": "wire-stripper",
+    "name": "Wire Stripper",
+    "description": "A dedicated wire stripper makes stripping the ends of hookup wire easier. Wire cutters can do the job, but it's more difficult.",
+    "img_src": "/assets/tools/wire-stripper.jpg"
   }
 ]
