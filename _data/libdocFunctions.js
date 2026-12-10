@@ -549,7 +549,12 @@ ${content}
             try {
                 const feedbackPath = path.join(process.cwd(), 'assets/includes/feedback.html');
                 const feedbackContent = fs.readFileSync(feedbackPath, 'utf8');
-                return feedbackContent;
+                // The ticket subject names the guide: "<product> Feedback".
+                // Liquid shortcodes see the page's frontmatter in this.ctx.environments.
+                const data = this?.ctx?.environments || {};
+                const subject = `${data.product || data.title || 'Guide'} Feedback`
+                    .replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+                return feedbackContent.replace('%subject%', subject);
             } catch (e) {
                 console.error('feedbackForm shortcode error:', e);
                 return '';

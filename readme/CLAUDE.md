@@ -107,7 +107,7 @@ Guides moved over from Pico: write the text of each shared `@[/mods/*.html]` sni
 
 ## Support / contact form
 
-There are several contact/request forms, all sharing one backend, a Cloudflare Pages Function at `functions/api/contact.js` (served at `/api/contact`). It opens a ticket in FreeScout (`aspiring-hog.pikapod.net`, mailbox 1) through the API & Webhooks module, with any uploaded files attached. This is separate from the older `{% feedbackForm %}` (post-build feedback, posts to the third-party FormSubmit.co, no attachments).
+There are several contact/request forms, all sharing one backend, a Cloudflare Pages Function at `functions/api/contact.js` (served at `/api/contact`). It opens a ticket in FreeScout (`aspiring-hog.pikapod.net`, mailbox 1) through the API & Webhooks module, with any uploaded files attached. The guides' `{% feedbackForm %}` (post-build feedback, from `assets/includes/feedback.html`) posts there too; its `_subject` is "<product> Feedback", filled in from the page's frontmatter by the shortcode, and failures show the form's own `#feedback-form-error` alert.
 
 - **`/docs/contact/`** (`docs/contact/index.md`) — the general-purpose form (name, email, a visible "Subject" field named `_subject` directly, message) for presales questions and anything that doesn't fit the two specialized forms below. Above the form it links out to those two.
 - **`/docs/contact/troubleshooting/`** (`docs/contact/troubleshooting.md`) — the troubleshooting-request form (kit/product, order #, issue description, test setup, what's been tried, up to 5 photos). Builds its `_subject` client-side from kit/product + order # right before submit, falling back to the hidden field's static default if JS is disabled.
