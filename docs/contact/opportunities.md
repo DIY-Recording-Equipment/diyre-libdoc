@@ -14,7 +14,7 @@ DIYRE does not currently have any open positions.
 {% alert 'Something went wrong submitting your request. Double check the required fields (name and a valid email) and try again, or email us directly at support@diyrecordingequipment.com.', 'danger', 'Submission Failed' %}
 </div>
 
-<form action="/support-form-handler.php" method="POST" id="form-opportunities">
+<form action="/api/contact" method="POST" enctype="multipart/form-data" id="form-opportunities">
     <input type="hidden" name="_subject" value="Job Application">
 
     <p aria-hidden="true" class="hp-field">

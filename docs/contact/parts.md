@@ -20,7 +20,7 @@ If your kit is missing a part or you damaged one while building, use this form t
 {% alert 'Something went wrong submitting your request. Double check the required fields (name and a valid email) and try again, or email us directly at support@diyrecordingequipment.com.', 'danger', 'Submission Failed' %}
 </div>
 
-<form action="/support-form-handler.php" method="POST" id="form-missing-parts">
+<form action="/api/contact" method="POST" id="form-missing-parts">
     <input type="hidden" name="_subject" value="Missing/Replacement Parts Request">
 
     <p aria-hidden="true" class="hp-field">

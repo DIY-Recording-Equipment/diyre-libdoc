@@ -53,7 +53,7 @@ The more of this you can provide up front, the faster we can diagnose the issue.
 {% alert 'Something went wrong submitting your request. Double check the required fields (name and a valid email) and try again, or email us directly at support@diyrecordingequipment.com.', 'danger', 'Submission Failed' %}
 </div>
 
-<form action="/support-form-handler.php" method="POST" enctype="multipart/form-data" id="form-support">
+<form action="/api/contact" method="POST" enctype="multipart/form-data" id="form-support">
     <input type="hidden" name="_subject" value="Troubleshooting Support Request">
 
     <p aria-hidden="true" class="hp-field">

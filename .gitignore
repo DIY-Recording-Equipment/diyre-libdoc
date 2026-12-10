@@ -11,3 +11,5 @@ mail-config.php
 # live SiteGround server directly (e.g. a "Connect to Server" mount) —
 # not repo content, just a local mirror of remote state.
 /www
+# Local state from `wrangler pages dev`
+.wrangler

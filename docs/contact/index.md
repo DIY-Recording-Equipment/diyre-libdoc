@@ -17,7 +17,7 @@ Otherwise, use the form below for anything else.
 {% alert 'Something went wrong submitting your request. Double check the required fields (name and a valid email) and try again, or email us directly at support@diyrecordingequipment.com.', 'danger', 'Submission Failed' %}
 </div>
 
-<form action="/support-form-handler.php" method="POST" id="form-contact-general">
+<form action="/api/contact" method="POST" id="form-contact-general">
     <p aria-hidden="true" class="hp-field">
         <label for="website">Leave this field empty</label>
         <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
