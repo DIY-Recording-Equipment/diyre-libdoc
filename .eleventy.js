@@ -70,8 +70,7 @@ export default function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("assets");
     eleventyConfig.addPassthroughCopy("core/assets");
     eleventyConfig.addPassthroughCopy("favicon.png");
-    eleventyConfig.addPassthroughCopy(".htaccess");
-    // Cloudflare Pages redirects (the .htaccess rewrites, for Pages)
+    // Cloudflare Pages redirects
     eleventyConfig.addPassthroughCopy("_redirects");
     // END FILE COPY
 

@@ -1,18 +1,18 @@
 # Converting a Pico guide to libdoc
 
-How to move an assembly guide from the old Pico site (`~/Sites/pico-manuals`) into this repo. It records the process and the decisions made while converting 73P 1.1 (`73p2.md`), which is the reference guide. Read `readme/CLAUDE.md` first for the repo layout, the step pattern and the shortcodes; this file only adds what the conversion work established.
+How assembly guides were moved from the old Pico site into this repo. It records the process and the decisions made while converting 73P 1.1 (`73p2.md`), which is the reference guide. The decisions still apply when writing or editing a guide. Read `readme/CLAUDE.md` first for the repo layout, the step pattern and the shortcodes; this file only adds what the conversion work established.
 
-Converted: 73p2, 73p, gbus, duo. No Pico guides are left to convert.
+**The conversion is finished.** All 24 Pico guides are in this repo; the work was merged into `main` and went live on Cloudflare Pages on 2026-12-10. The Pico source is archived on GitHub (`DIY-Recording-Equipment/pico-manuals`, read-only), and the local `~/Sites/pico-manuals` copy has been deleted. Paths to it below are historical; to look at a Pico original, browse the archived repo.
 
 ## Ground rules
 
-- Work on the `pico-merge` branch. Don't commit or push unless asked.
+- The conversion was done on the `pico-merge` branch, now merged. New work goes on `main` (or a branch from it; every branch gets a Pages preview). Don't commit or push unless asked.
 - The file name stays the Pico slug (`gbus.md` → `/gbus/`), so existing links and QR codes keep working.
 - Use `73p2.md` as the model for structure, wording and markup. Write step text in the house style (the `diyre-manual-tone` skill): full sentences, imperative, terse.
 - Leave out the Difficulty and Estimated Time fields. They were removed from every guide and from the template.
 - Leave out the Soldering 101 section.
 - **Images:**
-  - Copy the full-size originals from `pico-manuals/assets/<slug>/` into `assets/<slug>/`, never the `-600` thumbnails.
+  - Copy the full-size originals from `pico-manuals/assets/<slug>/` (now in the archived repo) into `assets/<slug>/`, never the `-600` thumbnails.
   - If an image isn't on disk, don't download it from the live site. Give the user the list of missing files and they'll find them locally. Download from manuals.diy.re only when the user says to, as they did for 73p's `finished.jpg`.
 - **Dev server:**
   - Run `npx @11ty/eleventy --serve --port=8080` in the background.

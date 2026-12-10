@@ -1,5 +1,4 @@
 # Cloudflare Pages redirects (copied to _site by .eleventy.js).
-# The same rules as the mod_rewrite block in .htaccess, which SiteGround uses.
 
 # Root visits go to the store's manuals landing page; this site has no homepage.
 /                  https://www.diyrecordingequipment.com/pages/manuals  301

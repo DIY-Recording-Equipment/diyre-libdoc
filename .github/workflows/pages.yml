@@ -66,11 +66,6 @@ jobs:
             exit 1
           fi
 
-      # .htaccess is for SiteGround (Apache) only; Pages uses _redirects.
-      # Remove this step, and .htaccess, once manuals.diy.re is on Pages.
-      - name: Remove SiteGround-only files
-        run: rm -f _site/.htaccess
-
       - name: Create the Pages project if it doesn't exist
         uses: cloudflare/wrangler-action@v3
         with:

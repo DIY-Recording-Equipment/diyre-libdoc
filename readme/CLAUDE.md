@@ -19,20 +19,19 @@ find _site -mindepth 1 -maxdepth 1 ! -name img -exec rm -rf {} + ; npx @11ty/ele
 
 11ty does not remove stale output between builds, so clear `_site` before a production build, but keep `_site/img`. eleventy-img skips any resized image that already exists there (its file name includes a hash of the source photo and the settings, so a changed photo gets a new file). With `_site/img` kept, a build takes seconds. From an empty `_site` it takes about 11 minutes, almost all of it resizing 2,600+ images. Use `rm -rf _site` only to clear out images of photos that were removed or replaced, which are harmless but get deployed.
 
-Deploy = copy the entire contents of a freshly-built `_site/` to the server. `_site/assets/` is passthrough-copied originals; `_site/img/` is auto-generated resized/reformatted derivatives from the `eleventy-img` plugin — both are required, neither is optional.
+A deploy uploads the whole of a freshly built `_site/` plus `functions/` (the contact-form backend). `_site/assets/` is passthrough-copied originals; `_site/img/` is auto-generated resized/reformatted derivatives from the `eleventy-img` plugin — both are required, neither is optional.
 
-## Build & deploy (GitHub Actions)
+## Build & deploy (Cloudflare Pages, via GitHub Actions)
 
-`.github/workflows/deploy.yml` builds and ships the site automatically — normally there's no need to build/deploy by hand.
+The site is hosted on **Cloudflare Pages**, project `diyre-manuals`, as a **Direct Upload** project (no Git connection on Cloudflare's side). `.github/workflows/pages.yml` builds and deploys it — normally there's no need to build or deploy by hand. It moved here from SiteGround on 2026-12-10.
 
-- **Trigger**: every push to `main` runs it. It can also be run manually without a new commit — GitHub web UI → repo → **Actions** tab → **Build and deploy to SiteGround** → **Run workflow** (this works because the workflow also listens for `workflow_dispatch`).
-- **Runner**: it runs on a **self-hosted runner — Peterson's own machine**, not one of GitHub's cloud runners, because SiteGround blocks/drops SSH connections from GitHub-hosted runners' datacenter IP ranges before the handshake completes; this machine's normal IP reaches SiteGround fine. The runner is installed at `~/actions-runner` and runs as a background launchd service (`actions.runner.DIY-Recording-Equipment.diyre-libdoc-runner`). **It must be running for pushes/dispatches to actually pick up and deploy** — check/control it with:
-  ```
-  ~/actions-runner/svc.sh status
-  ~/actions-runner/svc.sh start    # or stop
-  ```
-- **What the job does, in order**: checkout → `npm ci` → clean build (`rm -rf _site && npx @11ty/eleventy`) → a guard step that aborts the deploy if any built file still references the Eleventy dev-server's `.11ty/image` endpoint (catches a stray `--serve` process leaking dev-only URLs into the shipped HTML) → `rsync -avz` of `_site/` to SiteGround over SSH. The rsync has **no `--delete` flag** — files removed locally are left in place on the server rather than being removed, so anything placed on the server outside of `_site/` is never touched by a deploy.
-- **Secrets** (GitHub repo → Settings → Secrets and variables → Actions, already configured): `SITEGROUND_SSH_KEY`, `SITEGROUND_SSH_HOST`, `SITEGROUND_SSH_PORT`, `SITEGROUND_SSH_USER`, `SITEGROUND_REMOTE_PATH`.
+- **Trigger**: every push to any branch. `main` is the production branch and serves `https://manuals.diy.re` (a custom domain on the Pages project, through a CNAME to `diyre-manuals.pages.dev`). Any other branch becomes a preview at `https://<branch>.diyre-manuals.pages.dev`, which Pages marks `noindex`. The workflow can also be run by hand: GitHub → repo → **Actions** → **Build and deploy to Cloudflare Pages** → **Run workflow**.
+- **Runner**: GitHub's own `ubuntu-latest`. (The old SiteGround deploy needed a self-hosted runner on the Mac because SiteGround blocked GitHub's IPs; that's gone.)
+- **What the job does, in order**: checkout with full history (the "Last modified" dates come from git) → Node 22 + `npm ci` → restore `_site/img` from the Actions cache → clear everything in `_site` except `img` and build → the guard step that fails the deploy if any built file references the Eleventy dev-server's `.11ty/image` endpoint (catches a stray `--serve` process leaking dev-only URLs into the shipped HTML) → `wrangler pages project create` (ignored if the project exists) → `wrangler pages deploy _site --branch=<branch>` from the repo root, so `functions/` deploys with it. Wrangler uploads only files that changed.
+- **Build time**: the `_site/img` cache is what keeps builds short. A run without it (a new cache key, or a cache GitHub has evicted after 7 days unused) resizes every image and took about 30 minutes on GitHub's runner. The cache key is `eleventy-img-v1-<run id>` with `restore-keys: eleventy-img-v1-`; bump `v1` to start over and clear out images of photos that were removed or replaced.
+- **Redirects and 404**: `_redirects` (passthrough-copied) holds the redirects, e.g. `/` → the Shopify manuals page and the old `/contact` paths. `404.md` builds the 404 page; without it Pages would treat the site as a single-page app and serve the home page for every unknown URL.
+- **Secrets**: `CLOUDFLARE_API_TOKEN` (Cloudflare Pages: Edit) and `CLOUDFLARE_ACCOUNT_ID` are **organization** secrets on DIY-Recording-Equipment, available to public repos (this one and `diyre-maps`). The contact form's `FREESCOUT_API_KEY` is a secret on the Pages project itself, set separately for Production and Preview (see "Support / contact form").
+- **Undo a bad deploy**: Cloudflare dashboard → Workers & Pages → `diyre-manuals` → Deployments → pick an earlier production deployment → **Rollback**. Or revert the commit and push.
 
 ### ⚠️ Dev-server restart gotcha
 
@@ -140,6 +139,6 @@ There are several contact/request forms, all sharing one backend, a Cloudflare P
 
 ## Known open items / recent history
 
-- The Pico guides (`pico-manuals`, 24 guides) are being converted into this repo one at a time on the `pico-merge` branch (follow `readme/PICO-CONVERSION.md`), so `manuals.diy.re` becomes a single 11ty site ahead of the move from SiteGround to Cloudflare Pages. The plan and the list of guides still to convert are in `diyre-docs/Hosting/cloudflare-migration-plan.md`.
-- A live-site report ("lightbox and logo not loading on https://manuals.diy.re/ssdiy/") was raised but not yet diagnosed — the live site has bot-detection that blocks automated browser access, so this needs manual console/network inspection by a human, or a report of the actual browser console errors.
+- The Pico guides (24, from the old `pico-manuals` site) were converted into this repo on the `pico-merge` branch (see `readme/PICO-CONVERSION.md`), merged into `main` and moved with the site to Cloudflare Pages on 2026-12-10. `pico-manuals` is archived on GitHub. The rest of the SiteGround → Cloudflare move (maps, wiki, DNS) is tracked in `diyre-docs/Hosting/cloudflare-migration-plan.md`.
+- A live-site report ("lightbox and logo not loading on https://manuals.diy.re/ssdiy/") was raised but never diagnosed. It was made while the site was on SiteGround, whose bot detection blocked automated browser checks; on Cloudflare Pages (checked 2026-12-10) the page's logo, the glightbox CSS/JS and every script and stylesheet load (200). Drop this item if it isn't reported again.
 - `assets/` contains ~150 files that were previously found deleted-but-uncommitted in git working tree at least once this project's history — if things look missing, check `git status` before assuming they were never added.
