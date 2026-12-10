@@ -66,11 +66,10 @@ jobs:
             exit 1
           fi
 
-      # SiteGround-only files. Pages can't run PHP and would serve these as
-      # plain downloads. Remove this step once the contact form is a Pages
-      # Function and the PHP files are gone from the repo.
+      # .htaccess is for SiteGround (Apache) only; Pages uses _redirects.
+      # Remove this step, and .htaccess, once manuals.diy.re is on Pages.
       - name: Remove SiteGround-only files
-        run: rm -rf _site/support-form-handler.php _site/phpmailer _site/.htaccess
+        run: rm -f _site/.htaccess
 
       - name: Create the Pages project if it doesn't exist
         uses: cloudflare/wrangler-action@v3
