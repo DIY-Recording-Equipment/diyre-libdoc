@@ -11,7 +11,7 @@ product: PRODUCT NAME
 kit_sku: KIT-XXX.XX
 version: "1.0"
 product_url: https://www.diyrecordingequipment.com/products/PRODUCT-SLUG
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/PRODUCT-SLUG/PRODUCT-SLUG-sorting-1.0.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/PRODUCT-SLUG_Schematic.pdf
@@ -160,7 +160,7 @@ Before you wrap up, check the following things:
 {% stepBlock '/assets/template/placeholder.jpg', 'md' %}
 ### Congratulations! {.step}
 
-You've completed building your {{ product }}. Have a question or problem? [Drop us a line.](https://support.diy.re)
+You've completed building your {{ product }}. Have a question or problem? [Drop us a line.](/docs/contact/)
 {% endstepBlock %}
 
 ---

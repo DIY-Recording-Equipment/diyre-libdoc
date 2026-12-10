@@ -17,7 +17,7 @@ Cold or underheated solder joints cause the large majority of PR502 problems, wh
 
 ## No signal, no power, or intermittent operation {.step}
 
-1. Reflow your solder joints, looking especially for dull or "blobby" pads from underheated soldering. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints). This resolves the majority of PR502 issues without anything needing to be replaced.
+1. Reflow your solder joints, looking especially for dull or "blobby" pads from underheated soldering. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/). This resolves the majority of PR502 issues without anything needing to be replaced.
 2. If reflowing doesn't help, go to Section 2 or Section 3 depending on whether the problem is with power or with a specific module slot.
 
 ## No power {.step}

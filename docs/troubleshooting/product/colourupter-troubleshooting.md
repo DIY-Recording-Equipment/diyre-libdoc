@@ -21,7 +21,7 @@ This is expected behavior. The Colourupter has substantial built-in makeup gain,
 
 ## Distortion, sudden volume drops, or LED behavior that changes after the unit worked fine initially {.step}
 
-When something stops working after working for a while, this almost always indicates a cold solder joint. Reflow any joints that look dull or "blobby." See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints).
+When something stops working after working for a while, this almost always indicates a cold solder joint. Reflow any joints that look dull or "blobby." See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/).
 
 ## No distortion/compression {.step}
 

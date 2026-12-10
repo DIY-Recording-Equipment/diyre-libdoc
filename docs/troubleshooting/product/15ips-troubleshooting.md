@@ -43,7 +43,7 @@ The germanium 1N34A diodes are salvaged NOS glass-package parts and are more fra
 
 This is standard cold-joint territory, and it's the most common root cause across all of these symptoms, especially when the problem showed up after the module worked fine for a while.
 
-1. Reflow the solder joints, checking especially any that looked dull or "blobby." See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints).
+1. Reflow the solder joints, checking especially any that looked dull or "blobby." See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/).
 2. If reflowing doesn't resolve it, take high-resolution top and bottom photos of the board for a closer look.
 
 ## Request Troubleshooting Support

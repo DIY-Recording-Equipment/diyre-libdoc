@@ -5,7 +5,7 @@ product: Colourupter
 kit_sku: KIT-019.03
 version: "2.5"
 product_url: https://www.diyrecordingequipment.com/products/colourupter
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/colourupter/colourupter-sorting-2.0.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/Colourupter_2.5_Schematic.pdf?v=1716300129

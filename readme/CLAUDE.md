@@ -61,7 +61,7 @@ product: X
 kit_sku: KIT-XXX.XX
 version: "1.0"
 product_url: https://www.diyrecordingequipment.com/products/x
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/x/x-sorting.pdf   # optional
 schematic_url: https://...                    # optional

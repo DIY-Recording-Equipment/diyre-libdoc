@@ -55,7 +55,7 @@ This points to an IC installed backwards. Remove the affected part(s) before pow
 
 ## Something works fine for a while, then stops {.step}
 
-An intermittent issue is almost always caused by one or more cold solder joints. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints) for how to identify and fix cold joints.
+An intermittent issue is almost always caused by one or more cold solder joints. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/) for how to identify and fix cold joints.
 
 ## Balanced input test (6.2) reads double, half, or otherwise wrong {.step}
 

@@ -5,7 +5,7 @@ product: AurEx Colour
 kit_sku: KIT-111.01
 version: "1.0"
 product_url: https://www.diyrecordingequipment.com/products/aurex-colour
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/aurex/aurex-sorting-1.0.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/AurEx_1.0_Schematic.pdf?v=1709569565

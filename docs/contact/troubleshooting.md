@@ -22,15 +22,15 @@ Most build issues come down to something small: a missed solder joint, a swapped
 
 Go through the manual step-by-step and confirm you did everything correctly. Then check every solder joint. It's common to find that you missed a solder joint or put something in backwards, even if you're sure you didn't miss anything! Catching this yourself is almost always quicker than a support back-and-forth.
 
-- [Checking Your Assembly](https://support.diy.re/article/35-checking-your-assembly)
-- [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints)
+- [Checking Your Assembly](/docs/troubleshooting/general/checking-your-assembly/)
+- [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/)
 
 ## Consult our troubleshooting guides {.step}
 
 We maintain both general guides and guides specific to each product:
 
-- [General Troubleshooting Tips](https://support.diy.re/article/28-general-troubleshooting-tips)
-- Your product's specific troubleshooting guide (search support.diy.re for your product name)
+- [General Troubleshooting Tips](/docs/troubleshooting/general/general-troubleshooting-tips/)
+- Your product's specific guide, listed under [Product Troubleshooting](/docs/troubleshooting/product/)
 
 ## Still stuck? Contact our support team {.step}
 

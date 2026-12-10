@@ -5,7 +5,7 @@ product: Toneloc
 kit_sku: KIT-040.02
 version: "2.0"
 product_url: https://www.diyrecordingequipment.com/products/toneloc-level-loc-compressor-colour
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/toneloc/toneloc-sorting-2.0.pdf
 ---

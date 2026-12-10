@@ -19,7 +19,7 @@ Check the positions of Q7 and Q8 against the assembly guide. Having these two tr
 
 ## Intermittent, weak, or muted output {.step}
 
-Check for cold or blobby solder joints, especially at V+/V- and the transistor leads. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints) for how to reflow these properly.
+Check for cold or blobby solder joints, especially at V+/V- and the transistor leads. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/) for how to reflow these properly.
 
 ## A transistor or resistor looks damaged, or a 68 ohm resistor is smoking {.step}
 

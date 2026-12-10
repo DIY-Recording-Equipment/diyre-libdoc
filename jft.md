@@ -5,7 +5,7 @@ product: JFT Colour mkII
 kit_sku: KIT-014.02
 version: "mkII"
 product_url: https://www.diyrecordingequipment.com/products/jft-class-a-transistor-colour-mkii
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/jft/jft-mkii-sorting-1.1.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/JFT_mkII_Schematic.pdf?375

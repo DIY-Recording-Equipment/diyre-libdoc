@@ -5,7 +5,7 @@ product: SS-DIY
 kit_sku: KIT-117.01
 version: "1.0"
 product_url: https://www.diyrecordingequipment.com/products/ss-diy-stereo-input-switcher-kit
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 ---
 
@@ -104,7 +104,7 @@ Fasten the side panels with the flat-head screws, then attach the bottom panel w
 {% stepBlock '/assets/ssdiy/ssdiy-top.jpg', 'md' %}
 ### Congratulations! {.step}
 
-You've completed building your SS-DIY. If you have questions about using the SS-DIY, refer to the [Operation Manual](https://cdn.shopify.com/s/files/1/0698/2265/files/SS-DIY_Manual.pdf). Have a question or problem? [Drop us a line.](https://support.diy.re)
+You've completed building your SS-DIY. If you have questions about using the SS-DIY, refer to the [Operation Manual](https://cdn.shopify.com/s/files/1/0698/2265/files/SS-DIY_Manual.pdf). Have a question or problem? [Drop us a line.](/docs/contact/)
 {% endstepBlock %}
 
 ---

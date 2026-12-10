@@ -5,7 +5,7 @@ product: 15IPS Colour mkIII
 kit_sku: KIT-012.06
 version: "mkIII (2024)"
 product_url: https://www.diyrecordingequipment.com/products/15ips-tape-saturation-colour-mkii
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/15ips-mkiii/15ips-mkiii-sorting.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/15IPS_mkIII_Schematic.pdf?v=1713884579

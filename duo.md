@@ -5,7 +5,7 @@ product: Colour Duo
 kit_sku: KIT-100.01
 version: "1.1"
 product_url: https://www.diyrecordingequipment.com/products/colour-duo
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/Colour_Duo_IO_Board_1.0_Schematic.pdf?v=1620416395
 drawer_schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/Colour_Duo_Drawer_1.0_Schematic.pdf?v=1620416395

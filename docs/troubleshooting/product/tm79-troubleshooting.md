@@ -22,7 +22,7 @@ A TM79 that lights up but stays silent almost always means IC1 went in backward,
 
 ## Intermittent signal, low output, hiss, or oscillation sound {.step}
 
-1. Check for cold or blobby solder joints and reflow them. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints). This resolves most cases with these symptoms.
+1. Check for cold or blobby solder joints and reflow them. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/). This resolves most cases with these symptoms.
 2. If reflowing doesn't help, go to Section 3 to check for a damaged transistor.
 
 ## Hiss or noise beyond the TM79's normal baseline {.step}

@@ -19,7 +19,7 @@ This is normal. The XLR screws cut the threads in the plastic the first time the
 
 ## Low output or no sound {.step}
 
-Check for cold or "blobby" solder joints, especially around the transformer and the XLR jack. Reflow any joints that look suspect. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints).
+Check for cold or "blobby" solder joints, especially around the transformer and the XLR jack. Reflow any joints that look suspect. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/).
 
 ## Output seems too quiet compared to an active DI box {.step}
 

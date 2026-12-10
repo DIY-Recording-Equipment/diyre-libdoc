@@ -16,7 +16,7 @@ eleventyNavigation:
 
 ## No signal or low signal {.step}
 
-1. Reflow your solder joints. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints).
+1. Reflow your solder joints. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/).
 2. Check resistor values against the sorting sheet.
 3. Check the orientation of the IC.
 

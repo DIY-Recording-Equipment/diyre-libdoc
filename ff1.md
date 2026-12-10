@@ -5,7 +5,7 @@ product: FF1 Fuzz Colour
 kit_sku: KIT-099.01
 version: false
 product_url: https://www.diyrecordingequipment.com/products/ff1-fuzz-colour
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/ff1/FF1_Sorting_Sheet_1.3.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/FF1_1.0_Schematic.pdf?v=1587567682

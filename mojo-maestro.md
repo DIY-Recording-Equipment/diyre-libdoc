@@ -5,7 +5,7 @@ product: Mojo Maestro
 kit_sku: KIT-092.04
 version: false
 product_url: https://www.diyrecordingequipment.com/products/mojo-maestro-passive-clipping-colour
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/mojo-maestro/mojo-sorting-2.1.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/Mojo_Maestro_2.2_Schematic.pdf?v=1753890676

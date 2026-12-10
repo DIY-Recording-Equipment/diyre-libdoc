@@ -5,7 +5,7 @@ product: G Bus
 kit_sku: KIT-107.01
 version: "1.0"
 product_url: https://www.diyrecordingequipment.com/products/g-bus-compressor-kit
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 ---
 

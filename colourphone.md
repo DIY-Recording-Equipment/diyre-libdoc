@@ -5,7 +5,7 @@ product: Colourphone
 kit_sku: KIT-034.02
 version: false
 product_url: https://www.diyrecordingequipment.com/products/colourphone-telephone-distortion-colour
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/XQP_Colourphone_Schematic_1.3.pdf?8973696934571457842
 ---

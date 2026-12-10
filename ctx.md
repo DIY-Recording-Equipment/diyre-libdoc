@@ -5,7 +5,7 @@ product: CTX Colour mkII
 kit_sku: KIT-013.03
 version: "mkII"
 product_url: https://www.diyrecordingequipment.com/products/ctx-cinemag-transformer-colour-mkii
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/ctx/ctx-mkii-sorting-1.0.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/CTX_mkII_Schematic.pdf?375

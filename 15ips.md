@@ -4,7 +4,7 @@ title: 15IPS mkII Assembly Guide
 product: 15IPS Colour mkII
 version: "mkII"
 product_url: https://www.diyrecordingequipment.com/products/15ips-tape-saturation-colour-mkii
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/15ips/15ips-mkii-sorting-1.1.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/15IPS_mkII_Schematic.pdf?v=1586643559

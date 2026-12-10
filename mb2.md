@@ -5,7 +5,7 @@ product: MB2
 kit_sku: KIT-102.01
 version: "1.0"
 product_url: https://www.diyrecordingequipment.com/products/mb2
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/MB2_1.0_Schematic.pdf?v=1642446352
 ---

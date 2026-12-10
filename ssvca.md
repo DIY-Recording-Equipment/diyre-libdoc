@@ -5,7 +5,7 @@ product: SS VCA
 kit_sku: KIT-114.01
 version: false
 product_url: https://www.diyrecordingequipment.com/products/ssvca
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/ssvca/ssvca-sorting.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/SS_VCA_1.0_Schematic.pdf?v=1744651077

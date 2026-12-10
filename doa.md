@@ -5,7 +5,7 @@ product: DOA Colour
 kit_sku: KIT-041.03
 version: "1.1"
 product_url: https://www.diyrecordingequipment.com/products/doa-colour-kit
-support_url: https://support.diy.re/
+support_url: https://manuals.diy.re/docs/
 getting_started_url: https://www.diyrecordingequipment.com/pages/getting-started
 sorting_sheet_url: /assets/doa/doa-sorting-1.1.pdf
 schematic_url: https://cdn.shopify.com/s/files/1/0698/2265/files/DOA_Colour_schem_1.1.pdf?11950523102407337242

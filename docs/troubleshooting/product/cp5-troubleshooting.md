@@ -21,7 +21,7 @@ Most CP5 problems trace back to one of a handful of assembly slips: a swapped IC
 1. Check that U1, U2, and U3 are in the correct sockets and orientation.
 2. Check the values of all resistors.
 3. Check the orientation of all capacitors and the BR1 and BR2 diode bridges.
-4. Check solder joints. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints).
+4. Check solder joints. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/).
 
 
 ## Gain knob does nothing {.step}
@@ -30,7 +30,7 @@ Check the value and soldering of R14. A wrong value or cold solder joint here is
 ## Very low output, or hiss increasing as you turn the gain up {.step}
 
 1. If the noise is a steady, white-noise hiss that scales with gain, that's expected behavior, not a fault. The hiss will be higher if testing with a line input or nothing connected to the input.
-2. If instead you're hearing a "zappy" or buzzy static, or noise that's excessive even at moderate gain, reflow the board's solder joints. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints).
+2. If instead you're hearing a "zappy" or buzzy static, or noise that's excessive even at moderate gain, reflow the board's solder joints. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/).
 3. If reflowing doesn't help, U3 (THAT1512) is the most likely failed part.
 4. If the noise changes when you move the CP5 to a different slot or a different 500-series rack, the issue is more likely grounding in the rack than the CP5 itself.
 
@@ -42,7 +42,7 @@ Check the value and soldering of R14. A wrong value or cold solder joint here is
 
 ## Distortion, oscillation, or a descending beep tone when phantom power is engaged {.step}
 
-Reflow the solder joints around the phantom power section as described in #3 above. See [Cleaning Up Solder Joints](https://support.diy.re/article/20-cleaning-up-solder-joints). This resolves the majority of cases.
+Reflow the solder joints around the phantom power section as described in #3 above. See [Cleaning Up Solder Joints](/docs/troubleshooting/general/cleaning-up-solder-joints/). This resolves the majority of cases.
 
 ## Two CP5s don't measure exactly the same gain {.step}
 
