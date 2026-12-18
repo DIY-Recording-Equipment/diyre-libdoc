@@ -139,6 +139,6 @@ There are several contact/request forms, all sharing one backend, a Cloudflare P
 
 ## Known open items / recent history
 
-- The Pico guides (24, from the old `pico-manuals` site) were converted into this repo on the `pico-merge` branch (see `readme/PICO-CONVERSION.md`), merged into `main` and moved with the site to Cloudflare Pages on 2026-12-10. `pico-manuals` is archived on GitHub. The rest of the SiteGround → Cloudflare move (maps, wiki, DNS) is tracked in `diyre-docs/Hosting/cloudflare-migration-plan.md`.
+- The Pico guides (24, from the old `pico-manuals` site) were converted into this repo on the `pico-merge` branch (see `readme/PICO-CONVERSION.md`), merged into `main` and moved with the site to Cloudflare Pages on 2026-12-10. `pico-manuals` is archived on GitHub. The rest of the SiteGround → Cloudflare move (maps, wiki, DNS) was finished on 2026-12-18.
 - A live-site report ("lightbox and logo not loading on https://manuals.diy.re/ssdiy/") was raised but never diagnosed. It was made while the site was on SiteGround, whose bot detection blocked automated browser checks; on Cloudflare Pages (checked 2026-12-10) the page's logo, the glightbox CSS/JS and every script and stylesheet load (200). Drop this item if it isn't reported again.
 - `assets/` contains ~150 files that were previously found deleted-but-uncommitted in git working tree at least once this project's history — if things look missing, check `git status` before assuming they were never added.
